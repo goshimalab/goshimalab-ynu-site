@@ -139,14 +139,34 @@ The following is an overview of the examinations for **April 2027 enrollment**, 
 You can join this lab through either the **Graduate School of International Social Sciences, Department of Business Administration (Master's Program)** or the **Interfaculty Graduate School of Innovative and Practical Studies**. The two differ in coursework, degrees awarded, and examination types.
 
 <p class="table-caption">Graduate School of International Social Sciences, Department of Business Administration (Master's Program)</p>
-<div class="table-wrap" tabindex="0" role="region" aria-label="Scrollable table">
-<table class="compare admission">
-  <thead><tr><th>Examination</th><th>Eligibility (summary)</th><th>Selection</th><th>Schedule (April 2027 enrollment)</th></tr></thead>
-  <tbody>
-    <tr><th>General</th><td>University graduates (or expected graduates), etc.</td><td>1st stage: written test (essay)<br>2nd stage: oral examination<br>English test score required</td><td>Application: July 16–22, 2026<br>Written: Aug 24<br>Oral: Sep 4</td></tr>
-    <tr><th>Working professionals</th><td>Working professionals (see guidelines for eligibility)</td><td>1st stage: document screening<br>2nd stage: oral examination<br>English test score required</td><td>Application: July 16–22, 2026<br>Oral: Sep 4</td></tr>
-    <tr><th>Recommendation</th><td>Applicants who commit to enrolling and are recommended by the dean or supervisor of their university, or by the head of their company or organization</td><td>Document screening and oral examination</td><td>Application: June 4–10, 2026<br>Oral: June 29</td></tr>
-    <tr><th>Internal</th><td>Undergraduate students of Yokohama National University only (see the <a href="{{ '/graduate/#admission' | relative_url }}">Japanese page</a>)</td><td>Document screening and oral examination</td><td>Application: July 16–22, 2026<br>Oral: Sep 4</td></tr>
+<div class="table-wrap">
+<table class="compare admission compare-stacked" role="table">
+  <thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">Examination</th><th scope="col" role="columnheader">Eligibility (summary)</th><th scope="col" role="columnheader">Selection</th><th scope="col" role="columnheader">Schedule (April 2027 enrollment)</th></tr></thead>
+  <tbody role="rowgroup">
+    <tr role="row">
+      <th scope="row" role="rowheader">General</th>
+      <td role="cell"><span class="compare-label" aria-hidden="true">Eligibility (summary)</span>University graduates (or expected graduates), etc.</td>
+      <td role="cell"><span class="compare-label" aria-hidden="true">Selection</span>1st stage: written test (essay)<br>2nd stage: oral examination<br>English test score required</td>
+      <td role="cell"><span class="compare-label" aria-hidden="true">Schedule (April 2027 enrollment)</span>Application: July 16–22, 2026<br>Written: Aug 24<br>Oral: Sep 4</td>
+    </tr>
+    <tr role="row">
+      <th scope="row" role="rowheader">Working professionals</th>
+      <td role="cell"><span class="compare-label" aria-hidden="true">Eligibility (summary)</span>Working professionals (see guidelines for eligibility)</td>
+      <td role="cell"><span class="compare-label" aria-hidden="true">Selection</span>1st stage: document screening<br>2nd stage: oral examination<br>English test score required</td>
+      <td role="cell"><span class="compare-label" aria-hidden="true">Schedule (April 2027 enrollment)</span>Application: July 16–22, 2026<br>Oral: Sep 4</td>
+    </tr>
+    <tr role="row">
+      <th scope="row" role="rowheader">Recommendation</th>
+      <td role="cell"><span class="compare-label" aria-hidden="true">Eligibility (summary)</span>Applicants who commit to enrolling and are recommended by the dean or supervisor of their university, or by the head of their company or organization</td>
+      <td role="cell"><span class="compare-label" aria-hidden="true">Selection</span>Document screening and oral examination</td>
+      <td role="cell"><span class="compare-label" aria-hidden="true">Schedule (April 2027 enrollment)</span>Application: June 4–10, 2026<br>Oral: June 29</td>
+    </tr>
+    <tr role="row">
+      <th scope="row" role="rowheader">Internal</th>
+      <td role="cell"><span class="compare-label" aria-hidden="true">Eligibility (summary)</span>Undergraduate students of Yokohama National University only (see the <a href="{{ '/graduate/#admission' | relative_url }}">Japanese page</a>)</td>
+      <td role="cell"><span class="compare-label" aria-hidden="true">Selection</span>Document screening and oral examination</td>
+      <td role="cell"><span class="compare-label" aria-hidden="true">Schedule (April 2027 enrollment)</span>Application: July 16–22, 2026<br>Oral: Sep 4</td>
+    </tr>
   </tbody>
 </table>
 </div>
@@ -157,13 +177,28 @@ You can join this lab through either the **Graduate School of International Soci
 </ul>
 
 <p class="table-caption">Interfaculty Graduate School of Innovative and Practical Studies</p>
-<div class="table-wrap" tabindex="0" role="region" aria-label="Scrollable table">
-<table class="compare admission">
-  <thead><tr><th>Examination</th><th>Eligibility (summary)</th><th>Selection</th><th>Schedule (April 2027 enrollment)</th></tr></thead>
-  <tbody>
-    <tr><th>General</th><td>University graduates (or expected graduates), etc.</td><td>Written test and oral examination (applicants choosing a supervisor from the Department of Business Administration take the same essay test and oral examination as that department)<br>English test score required</td><td>Application: June 1–5, 2026<br>Written: Aug 24<br>Oral: Sep 4</td></tr>
-    <tr><th>Special selection</th><td>Applicants recommended by their current university, ranked in the top third of their department at the end of the third year (or with grades of 80 or higher in at least half of their credits), and who commit to enrolling</td><td>Oral examination (unsuccessful applicants may proceed to the general examination)</td><td>Application: June 1–5, 2026<br>Selection: July 5</td></tr>
-    <tr><th>Working professionals</th><td>Working professionals (see guidelines for eligibility)</td><td>Oral examination and application documents</td><td>Application: Nov 2–6, 2026<br>Oral: Dec 5</td></tr>
+<div class="table-wrap">
+<table class="compare admission compare-stacked" role="table">
+  <thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">Examination</th><th scope="col" role="columnheader">Eligibility (summary)</th><th scope="col" role="columnheader">Selection</th><th scope="col" role="columnheader">Schedule (April 2027 enrollment)</th></tr></thead>
+  <tbody role="rowgroup">
+    <tr role="row">
+      <th scope="row" role="rowheader">General</th>
+      <td role="cell"><span class="compare-label" aria-hidden="true">Eligibility (summary)</span>University graduates (or expected graduates), etc.</td>
+      <td role="cell"><span class="compare-label" aria-hidden="true">Selection</span>Written test and oral examination (applicants choosing a supervisor from the Department of Business Administration take the same essay test and oral examination as that department)<br>English test score required</td>
+      <td role="cell"><span class="compare-label" aria-hidden="true">Schedule (April 2027 enrollment)</span>Application: June 1–5, 2026<br>Written: Aug 24<br>Oral: Sep 4</td>
+    </tr>
+    <tr role="row">
+      <th scope="row" role="rowheader">Special selection</th>
+      <td role="cell"><span class="compare-label" aria-hidden="true">Eligibility (summary)</span>Applicants recommended by their current university, ranked in the top third of their department at the end of the third year (or with grades of 80 or higher in at least half of their credits), and who commit to enrolling</td>
+      <td role="cell"><span class="compare-label" aria-hidden="true">Selection</span>Oral examination (unsuccessful applicants may proceed to the general examination)</td>
+      <td role="cell"><span class="compare-label" aria-hidden="true">Schedule (April 2027 enrollment)</span>Application: June 1–5, 2026<br>Selection: July 5</td>
+    </tr>
+    <tr role="row">
+      <th scope="row" role="rowheader">Working professionals</th>
+      <td role="cell"><span class="compare-label" aria-hidden="true">Eligibility (summary)</span>Working professionals (see guidelines for eligibility)</td>
+      <td role="cell"><span class="compare-label" aria-hidden="true">Selection</span>Oral examination and application documents</td>
+      <td role="cell"><span class="compare-label" aria-hidden="true">Schedule (April 2027 enrollment)</span>Application: Nov 2–6, 2026<br>Oral: Dec 5</td>
+    </tr>
   </tbody>
 </table>
 </div>
@@ -176,11 +211,16 @@ You can join this lab through either the **Graduate School of International Soci
 <h3 id="doctor-admission">Doctoral Program</h3>
 
 <p class="table-caption">Graduate School of International Social Sciences, Department of Business Administration (Doctoral Program)</p>
-<div class="table-wrap" tabindex="0" role="region" aria-label="Scrollable table">
-<table class="compare admission">
-  <thead><tr><th>Examination</th><th>Eligibility (summary)</th><th>Selection</th><th>Schedule</th></tr></thead>
-  <tbody>
-    <tr><th>General<br>Working professionals</th><td>Holders (or expected holders) of a master's or professional degree, etc. See guidelines for the working professionals examination. The difference between the two is the availability of the long-term study system</td><td>Overall evaluation of English test score (TOEFL-iBT or TOEIC L&amp;R), a submitted research paper, and an oral examination (based on the list of research achievements, report of professional experience, submitted paper, and research plan)</td><td>April 2027 enrollment / October 2026 enrollment (second round)<br>Application: July 16–22, 2026<br>Oral: Aug 24</td></tr>
+<div class="table-wrap">
+<table class="compare admission compare-stacked" role="table">
+  <thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">Examination</th><th scope="col" role="columnheader">Eligibility (summary)</th><th scope="col" role="columnheader">Selection</th><th scope="col" role="columnheader">Schedule</th></tr></thead>
+  <tbody role="rowgroup">
+    <tr role="row">
+      <th scope="row" role="rowheader">General<br>Working professionals</th>
+      <td role="cell"><span class="compare-label" aria-hidden="true">Eligibility (summary)</span>Holders (or expected holders) of a master's or professional degree, etc. See guidelines for the working professionals examination. The difference between the two is the availability of the long-term study system</td>
+      <td role="cell"><span class="compare-label" aria-hidden="true">Selection</span>Overall evaluation of English test score (TOEFL-iBT or TOEIC L&amp;R), a submitted research paper, and an oral examination (based on the list of research achievements, report of professional experience, submitted paper, and research plan)</td>
+      <td role="cell"><span class="compare-label" aria-hidden="true">Schedule</span>April 2027 enrollment / October 2026 enrollment (second round)<br>Application: July 16–22, 2026<br>Oral: Aug 24</td>
+    </tr>
   </tbody>
 </table>
 </div>

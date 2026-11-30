@@ -49,17 +49,38 @@ has_contact: true
 
 ご相談の内容に応じて、次のような枠組みがあります。どの枠組みが適しているか分からない場合も、まずはご相談ください。内容をお伺いしたうえで、適した進め方をご提案します。
 
-<div class="table-wrap" tabindex="0" role="region" aria-label="横にスクロールできる表">
-<table class="compare">
-  <thead><tr><th>枠組み</th><th>内容</th></tr></thead>
-  <tbody>
-    <tr><th>共同研究</th><td>企業等と研究室が同一のテーマについて役割を分担し、協力して研究を行います。中長期的なテーマや、新しい分析手法の開発に適しています。</td></tr>
-    <tr><th>受託研究</th><td>企業等から委託を受けて研究室が調査・分析を実施し、結果を報告します。分析の対象や期間が明確なテーマに適しています。</td></tr>
-    <tr><th>学術指導<br>技術相談</th><td>データ分析の設計や手法の選択、分析結果の解釈などについて、学術的な観点から有償で助言・指導を行います。学術論文としての成果化は前提としないため、社内での検討や実務への適用を目的としたご相談にも対応できます。</td></tr>
-    <tr><th>顧問<br>社外委員</th><td>アドバイザー・顧問、審議会や研究会の委員などをお引き受けします。学術的な成果ではなく実務的な助言が中心となるご依頼で構いません。個人の兼業として受けるため、大学の兼業許可が必要です。</td></tr>
-    <tr><th>講演<br>社内研修</th><td>投資理論や金融市場の分析など、ファイナンスをテーマとした講演・セミナー・社内研修を行います（オンライン可）。</td></tr>
-    <tr><th>寄附金<br>寄附講座</th><td>研究活動へのご支援としての寄附金、および寄附講座の設置を受け入れています。特定の成果の対価ではない点が研究契約と異なります。</td></tr>
-    <tr><th>取材<br>原稿執筆</th><td>メディアの取材対応、記事・レポート等への寄稿をお引き受けします。</td></tr>
+<div class="table-wrap">
+<table class="compare compare-stacked" role="table">
+  <thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">枠組み</th><th scope="col" role="columnheader">内容</th></tr></thead>
+  <tbody role="rowgroup">
+    <tr role="row">
+      <th scope="row" role="rowheader">共同研究</th>
+      <td role="cell"><span class="compare-label" aria-hidden="true">内容</span>企業等と研究室が同一のテーマについて役割を分担し、協力して研究を行います。中長期的なテーマや、新しい分析手法の開発に適しています。</td>
+    </tr>
+    <tr role="row">
+      <th scope="row" role="rowheader">受託研究</th>
+      <td role="cell"><span class="compare-label" aria-hidden="true">内容</span>企業等から委託を受けて研究室が調査・分析を実施し、結果を報告します。分析の対象や期間が明確なテーマに適しています。</td>
+    </tr>
+    <tr role="row">
+      <th scope="row" role="rowheader">学術指導<br>技術相談</th>
+      <td role="cell"><span class="compare-label" aria-hidden="true">内容</span>データ分析の設計や手法の選択、分析結果の解釈などについて、学術的な観点から有償で助言・指導を行います。学術論文としての成果化は前提としないため、社内での検討や実務への適用を目的としたご相談にも対応できます。</td>
+    </tr>
+    <tr role="row">
+      <th scope="row" role="rowheader">顧問<br>社外委員</th>
+      <td role="cell"><span class="compare-label" aria-hidden="true">内容</span>アドバイザー・顧問、審議会や研究会の委員などをお引き受けします。学術的な成果ではなく実務的な助言が中心となるご依頼で構いません。個人の兼業として受けるため、大学の兼業許可が必要です。</td>
+    </tr>
+    <tr role="row">
+      <th scope="row" role="rowheader">講演<br>社内研修</th>
+      <td role="cell"><span class="compare-label" aria-hidden="true">内容</span>投資理論や金融市場の分析など、ファイナンスをテーマとした講演・セミナー・社内研修を行います（オンライン可）。</td>
+    </tr>
+    <tr role="row">
+      <th scope="row" role="rowheader">寄附金<br>寄附講座</th>
+      <td role="cell"><span class="compare-label" aria-hidden="true">内容</span>研究活動へのご支援としての寄附金、および寄附講座の設置を受け入れています。特定の成果の対価ではない点が研究契約と異なります。</td>
+    </tr>
+    <tr role="row">
+      <th scope="row" role="rowheader">取材<br>原稿執筆</th>
+      <td role="cell"><span class="compare-label" aria-hidden="true">内容</span>メディアの取材対応、記事・レポート等への寄稿をお引き受けします。</td>
+    </tr>
   </tbody>
 </table>
 </div>
@@ -73,16 +94,34 @@ has_contact: true
 
 費用は、分析の内容・規模・期間や、必要なデータの購入費などによって異なります。以下はご検討の際の目安です。ご相談の内容をお伺いしたうえで、正式なお見積りをお示しします。
 
-<div class="table-wrap" tabindex="0" role="region" aria-label="横にスクロールできる表">
-<table class="compare">
-  <thead><tr><th>枠組み</th><th>費用の目安</th></tr></thead>
-  <tbody>
-    <tr><th>共同研究<br>受託研究</th><td>年額50万〜200万円程度（直接経費）。これに加えて、大学の規定により直接経費の30%の間接経費が必要です。企業等から研究員を派遣される場合は、1人につき年額40万円（税抜）の研究料がかかります。</td></tr>
-    <tr><th>学術指導<br>技術相談</th><td>月額10万円程度から。期間と打合せの頻度に応じて設定します。</td></tr>
-    <tr><th>顧問<br>社外委員</th><td>月額5万円程度から。関与の頻度と範囲に応じてご相談します。</td></tr>
-    <tr><th>講演<br>社内研修</th><td>90分程度の講演で1回10万円程度から。研修の回数や資料作成の範囲に応じて調整します。</td></tr>
-    <tr><th>取材<br>原稿執筆</th><td>内容と工数に応じてご相談ください。</td></tr>
-    <tr><th>寄附金<br>寄附講座</th><td>金額は任意です。使途のご希望とあわせてご相談ください。</td></tr>
+<div class="table-wrap">
+<table class="compare compare-stacked" role="table">
+  <thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">枠組み</th><th scope="col" role="columnheader">費用の目安</th></tr></thead>
+  <tbody role="rowgroup">
+    <tr role="row">
+      <th scope="row" role="rowheader">共同研究<br>受託研究</th>
+      <td role="cell"><span class="compare-label" aria-hidden="true">費用の目安</span>年額50万〜200万円程度（直接経費）。これに加えて、大学の規定により直接経費の30%の間接経費が必要です。企業等から研究員を派遣される場合は、1人につき年額40万円（税抜）の研究料がかかります。</td>
+    </tr>
+    <tr role="row">
+      <th scope="row" role="rowheader">学術指導<br>技術相談</th>
+      <td role="cell"><span class="compare-label" aria-hidden="true">費用の目安</span>月額10万円程度から。期間と打合せの頻度に応じて設定します。</td>
+    </tr>
+    <tr role="row">
+      <th scope="row" role="rowheader">顧問<br>社外委員</th>
+      <td role="cell"><span class="compare-label" aria-hidden="true">費用の目安</span>月額5万円程度から。関与の頻度と範囲に応じてご相談します。</td>
+    </tr>
+    <tr role="row">
+      <th scope="row" role="rowheader">講演<br>社内研修</th>
+      <td role="cell"><span class="compare-label" aria-hidden="true">費用の目安</span>90分程度の講演で1回10万円程度から。研修の回数や資料作成の範囲に応じて調整します。</td>
+    </tr>
+    <tr role="row">
+      <th scope="row" role="rowheader">取材<br>原稿執筆</th>
+      <td role="cell"><span class="compare-label" aria-hidden="true">費用の目安</span>内容と工数に応じてご相談ください。</td>
+    </tr>
+    <tr role="row">
+      <th scope="row" role="rowheader">寄附金<br>寄附講座</th>
+      <td role="cell"><span class="compare-label" aria-hidden="true">費用の目安</span>金額は任意です。使途のご希望とあわせてご相談ください。</td>
+    </tr>
   </tbody>
 </table>
 </div>

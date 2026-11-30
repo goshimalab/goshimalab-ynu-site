@@ -131,14 +131,34 @@ has_contact: true
 当研究室には、**国際社会科学府 経営学専攻（博士課程前期）**と**先進実践学環**のどちらからでも配属できます。履修科目や取得学位、入試方式が異なります。
 
 <p class="table-caption">国際社会科学府 経営学専攻（博士課程前期）</p>
-<div class="table-wrap" tabindex="0" role="region" aria-label="横にスクロールできる表">
-<table class="compare admission">
-  <thead><tr><th>入試方式</th><th>対象・出願資格の概要</th><th>選抜方法</th><th>日程（2027年4月入学）</th></tr></thead>
-  <tbody>
-    <tr><th>一般入試</th><td>大学卒業（見込み）者など</td><td>第1次：筆記試験（論文）<br>第2次：口述試験<br>英語スコアの提出が必要</td><td>出願：2026年7月16日〜22日<br>筆記：8月24日<br>口述：9月4日</td></tr>
-    <tr><th>社会人入試</th><td>社会人（出願資格は募集要項を参照）</td><td>第1次：書類審査<br>第2次：口述試験<br>英語スコアの提出が必要</td><td>出願：2026年7月16日〜22日<br>口述：9月4日</td></tr>
-    <tr><th>推薦入学試験</th><td>入学を確約でき、出身大学の学部長・指導教員、または所属企業・組織の部門長・所属長の推薦を得られる者</td><td>書類審査・口述試験</td><td>出願：2026年6月4日〜10日<br>口述：6月29日</td></tr>
-    <tr><th>内部進学試験</th><td>横浜国立大学の学部（教育・経済・経営・理工・都市科学）に在籍し、3年次終了時の累積GPAが3.1以上・修得単位が原則100単位以上で、指導教員の推薦を得た者</td><td>書類審査・口述試験</td><td>出願：2026年7月16日〜22日<br>口述：9月4日</td></tr>
+<div class="table-wrap">
+<table class="compare admission compare-stacked" role="table">
+  <thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">入試方式</th><th scope="col" role="columnheader">対象・出願資格の概要</th><th scope="col" role="columnheader">選抜方法</th><th scope="col" role="columnheader">日程（2027年4月入学）</th></tr></thead>
+  <tbody role="rowgroup">
+    <tr role="row">
+      <th scope="row" role="rowheader">一般入試</th>
+      <td role="cell"><span class="compare-label" aria-hidden="true">対象・出願資格の概要</span>大学卒業（見込み）者など</td>
+      <td role="cell"><span class="compare-label" aria-hidden="true">選抜方法</span>第1次：筆記試験（論文）<br>第2次：口述試験<br>英語スコアの提出が必要</td>
+      <td role="cell"><span class="compare-label" aria-hidden="true">日程（2027年4月入学）</span>出願：2026年7月16日〜22日<br>筆記：8月24日<br>口述：9月4日</td>
+    </tr>
+    <tr role="row">
+      <th scope="row" role="rowheader">社会人入試</th>
+      <td role="cell"><span class="compare-label" aria-hidden="true">対象・出願資格の概要</span>社会人（出願資格は募集要項を参照）</td>
+      <td role="cell"><span class="compare-label" aria-hidden="true">選抜方法</span>第1次：書類審査<br>第2次：口述試験<br>英語スコアの提出が必要</td>
+      <td role="cell"><span class="compare-label" aria-hidden="true">日程（2027年4月入学）</span>出願：2026年7月16日〜22日<br>口述：9月4日</td>
+    </tr>
+    <tr role="row">
+      <th scope="row" role="rowheader">推薦入学試験</th>
+      <td role="cell"><span class="compare-label" aria-hidden="true">対象・出願資格の概要</span>入学を確約でき、出身大学の学部長・指導教員、または所属企業・組織の部門長・所属長の推薦を得られる者</td>
+      <td role="cell"><span class="compare-label" aria-hidden="true">選抜方法</span>書類審査・口述試験</td>
+      <td role="cell"><span class="compare-label" aria-hidden="true">日程（2027年4月入学）</span>出願：2026年6月4日〜10日<br>口述：6月29日</td>
+    </tr>
+    <tr role="row">
+      <th scope="row" role="rowheader">内部進学試験</th>
+      <td role="cell"><span class="compare-label" aria-hidden="true">対象・出願資格の概要</span>横浜国立大学の学部（教育・経済・経営・理工・都市科学）に在籍し、3年次終了時の累積GPAが3.1以上・修得単位が原則100単位以上で、指導教員の推薦を得た者</td>
+      <td role="cell"><span class="compare-label" aria-hidden="true">選抜方法</span>書類審査・口述試験</td>
+      <td role="cell"><span class="compare-label" aria-hidden="true">日程（2027年4月入学）</span>出願：2026年7月16日〜22日<br>口述：9月4日</td>
+    </tr>
   </tbody>
 </table>
 </div>
@@ -149,13 +169,28 @@ has_contact: true
 </ul>
 
 <p class="table-caption">先進実践学環</p>
-<div class="table-wrap" tabindex="0" role="region" aria-label="横にスクロールできる表">
-<table class="compare admission">
-  <thead><tr><th>入試方式</th><th>対象・出願資格の概要</th><th>選抜方法</th><th>日程（2027年4月入学）</th></tr></thead>
-  <tbody>
-    <tr><th>一般選抜</th><td>大学卒業（見込み）者など</td><td>筆記試験・口述試験（経営学専攻の教員を志望する場合は、経営学専攻と同じ論文試験・口述試験）<br>英語スコアの提出が必要</td><td>出願：2026年6月1日〜5日<br>筆記：8月24日<br>口述：9月4日</td></tr>
-    <tr><th>特別選抜</th><td>在籍大学から推薦され、3年次修了時の成績が所属学科で上位3分の1以内（または評価80点以上の単位が総修得単位の2分の1以上）で、入学を確約できる者</td><td>口述試験（不合格の場合は、そのまま一般選抜を受験可能）</td><td>出願：2026年6月1日〜5日<br>選抜：7月5日</td></tr>
-    <tr><th>社会人特別選抜</th><td>社会人（出願資格は募集要項を参照）</td><td>口述試験・出願書類</td><td>出願：2026年11月2日〜6日<br>口述：12月5日</td></tr>
+<div class="table-wrap">
+<table class="compare admission compare-stacked" role="table">
+  <thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">入試方式</th><th scope="col" role="columnheader">対象・出願資格の概要</th><th scope="col" role="columnheader">選抜方法</th><th scope="col" role="columnheader">日程（2027年4月入学）</th></tr></thead>
+  <tbody role="rowgroup">
+    <tr role="row">
+      <th scope="row" role="rowheader">一般選抜</th>
+      <td role="cell"><span class="compare-label" aria-hidden="true">対象・出願資格の概要</span>大学卒業（見込み）者など</td>
+      <td role="cell"><span class="compare-label" aria-hidden="true">選抜方法</span>筆記試験・口述試験（経営学専攻の教員を志望する場合は、経営学専攻と同じ論文試験・口述試験）<br>英語スコアの提出が必要</td>
+      <td role="cell"><span class="compare-label" aria-hidden="true">日程（2027年4月入学）</span>出願：2026年6月1日〜5日<br>筆記：8月24日<br>口述：9月4日</td>
+    </tr>
+    <tr role="row">
+      <th scope="row" role="rowheader">特別選抜</th>
+      <td role="cell"><span class="compare-label" aria-hidden="true">対象・出願資格の概要</span>在籍大学から推薦され、3年次修了時の成績が所属学科で上位3分の1以内（または評価80点以上の単位が総修得単位の2分の1以上）で、入学を確約できる者</td>
+      <td role="cell"><span class="compare-label" aria-hidden="true">選抜方法</span>口述試験（不合格の場合は、そのまま一般選抜を受験可能）</td>
+      <td role="cell"><span class="compare-label" aria-hidden="true">日程（2027年4月入学）</span>出願：2026年6月1日〜5日<br>選抜：7月5日</td>
+    </tr>
+    <tr role="row">
+      <th scope="row" role="rowheader">社会人特別選抜</th>
+      <td role="cell"><span class="compare-label" aria-hidden="true">対象・出願資格の概要</span>社会人（出願資格は募集要項を参照）</td>
+      <td role="cell"><span class="compare-label" aria-hidden="true">選抜方法</span>口述試験・出願書類</td>
+      <td role="cell"><span class="compare-label" aria-hidden="true">日程（2027年4月入学）</span>出願：2026年11月2日〜6日<br>口述：12月5日</td>
+    </tr>
   </tbody>
 </table>
 </div>
@@ -168,11 +203,16 @@ has_contact: true
 <h3 id="doctor-admission">博士後期課程</h3>
 
 <p class="table-caption">国際社会科学府 経営学専攻（博士課程後期）</p>
-<div class="table-wrap" tabindex="0" role="region" aria-label="横にスクロールできる表">
-<table class="compare admission">
-  <thead><tr><th>入試方式</th><th>対象・出願資格の概要</th><th>選抜方法</th><th>日程</th></tr></thead>
-  <tbody>
-    <tr><th>一般入試<br>社会人入試</th><td>修士の学位または専門職学位を有する（見込み）者など。社会人入試の出願資格は募集要項を参照。両者の違いは長期履修制度の有無です</td><td>英語スコア（TOEFL-iBT または TOEIC L&amp;R）、審査用論文の審査、口述試験（研究業績リスト・実務経験報告書・審査用論文・研究計画書に基づく）を総合して判定</td><td>2027年4月入学・2026年10月入学（2次募集）<br>出願：2026年7月16日〜22日<br>口述：8月24日</td></tr>
+<div class="table-wrap">
+<table class="compare admission compare-stacked" role="table">
+  <thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">入試方式</th><th scope="col" role="columnheader">対象・出願資格の概要</th><th scope="col" role="columnheader">選抜方法</th><th scope="col" role="columnheader">日程</th></tr></thead>
+  <tbody role="rowgroup">
+    <tr role="row">
+      <th scope="row" role="rowheader">一般入試<br>社会人入試</th>
+      <td role="cell"><span class="compare-label" aria-hidden="true">対象・出願資格の概要</span>修士の学位または専門職学位を有する（見込み）者など。社会人入試の出願資格は募集要項を参照。両者の違いは長期履修制度の有無です</td>
+      <td role="cell"><span class="compare-label" aria-hidden="true">選抜方法</span>英語スコア（TOEFL-iBT または TOEIC L&amp;R）、審査用論文の審査、口述試験（研究業績リスト・実務経験報告書・審査用論文・研究計画書に基づく）を総合して判定</td>
+      <td role="cell"><span class="compare-label" aria-hidden="true">日程</span>2027年4月入学・2026年10月入学（2次募集）<br>出願：2026年7月16日〜22日<br>口述：8月24日</td>
+    </tr>
   </tbody>
 </table>
 </div>

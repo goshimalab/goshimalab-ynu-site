@@ -402,6 +402,8 @@ main.container { max-width: calc(50rem + 40px); }
 .compare th, .compare td { border: 1px solid var(--line); padding: 12px 16px; text-align: left; vertical-align: top; }
 .compare thead th { background: var(--navy); color: #fff; font-weight: 700; }
 .compare tbody th { background: var(--bg-soft); font-weight: 500; white-space: nowrap; width: 8em; }
+.compare-stacked th, .compare-stacked td { overflow-wrap: anywhere; }
+.compare-label { display: none; }
 
 /* ---------- Anchor tabs ---------- */
 .jump { display: flex; flex-wrap: wrap; gap: 10px; margin: 20px 0; }
@@ -615,6 +617,46 @@ main.container { max-width: calc(50rem + 40px); }
 :lang(en) .compare tbody th { white-space: normal; }
 :lang(en) .compare.admission th:nth-child(1) { width: 11em; }
 :lang(en) .compare.info th { width: 12em; }
+
+@media (max-width: 820px) {
+  .compare-stacked,
+  .compare-stacked tbody,
+  .compare-stacked tr,
+  .compare-stacked th,
+  .compare-stacked td {
+    display: block;
+  }
+  .compare.compare-stacked { min-width: 0; }
+  .compare-stacked thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+  .compare-stacked tbody tr {
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    overflow: hidden;
+  }
+  .compare-stacked tbody tr + tr { margin-top: 12px; }
+  .compare.compare-stacked tbody th,
+  .compare-stacked td {
+    width: auto;
+    border: 0;
+    padding: 10px 14px;
+    white-space: normal;
+  }
+  .compare.compare-stacked tbody th { color: var(--navy); font-weight: 700; }
+  .compare-stacked td + td { border-top: 1px solid var(--line); }
+  .compare-stacked .compare-label {
+    display: block;
+    color: var(--navy);
+    font-size: 0.875rem;
+    font-weight: 700;
+  }
+}
 
 @media (max-width: 600px) {
   .compare.info th,

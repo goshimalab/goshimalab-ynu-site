@@ -78,13 +78,25 @@ has_contact: true
 
 実際の金融市場や企業に関するデータを分析します。数値のデータだけでなく、文章のデータも扱うことが特徴です。
 
-<div class="table-wrap" tabindex="0" role="region" aria-label="横にスクロールできる表">
-<table class="compare">
-  <thead><tr><th>データの種類</th><th>内容</th><th>分析の例</th></tr></thead>
-  <tbody>
-    <tr><th>市場データ</th><td>株式、債券、為替、暗号資産などの価格や取引量</td><td>リスクの計測、リターンの予測、市場間の関係</td></tr>
-    <tr><th>企業・経済のデータ</th><td>企業の財務情報やCO2排出量、景気・物価・金利などの経済指標</td><td>企業の特徴や経済の動きと株式リターンの関係</td></tr>
-    <tr><th>テキストデータ</th><td>ニュース記事、企業開示資料、SNSなど</td><td>文章の内容と株価の関係</td></tr>
+<div class="table-wrap">
+<table class="compare compare-stacked" role="table">
+  <thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">データの種類</th><th scope="col" role="columnheader">内容</th><th scope="col" role="columnheader">分析の例</th></tr></thead>
+  <tbody role="rowgroup">
+    <tr role="row">
+      <th scope="row" role="rowheader">市場データ</th>
+      <td role="cell"><span class="compare-label" aria-hidden="true">内容</span>株式、債券、為替、暗号資産などの価格や取引量</td>
+      <td role="cell"><span class="compare-label" aria-hidden="true">分析の例</span>リスクの計測、リターンの予測、市場間の関係</td>
+    </tr>
+    <tr role="row">
+      <th scope="row" role="rowheader">企業・経済のデータ</th>
+      <td role="cell"><span class="compare-label" aria-hidden="true">内容</span>企業の財務情報やCO2排出量、景気・物価・金利などの経済指標</td>
+      <td role="cell"><span class="compare-label" aria-hidden="true">分析の例</span>企業の特徴や経済の動きと株式リターンの関係</td>
+    </tr>
+    <tr role="row">
+      <th scope="row" role="rowheader">テキストデータ</th>
+      <td role="cell"><span class="compare-label" aria-hidden="true">内容</span>ニュース記事、企業開示資料、SNSなど</td>
+      <td role="cell"><span class="compare-label" aria-hidden="true">分析の例</span>文章の内容と株価の関係</td>
+    </tr>
   </tbody>
 </table>
 </div>
