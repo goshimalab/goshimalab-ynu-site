@@ -68,11 +68,6 @@ The Goshima Lab welcomes students who are eager to conduct research in **finance
       <h3>Work Anywhere</h3>
       <p>Student rooms and the library are available. Unlike labs in science and engineering, there is no lab room where everyone is stationed, so you can work wherever suits you, at home or on campus.</p>
     </div>
-    <div class="feature">
-      <span class="feature-icon">{% include icon.html name="yen" %}</span>
-      <h3>Research Expenses</h3>
-      <p>The lab budget covers, as far as possible, expenses such as PCs, data, books, conference fees, travel for presentations, and publication fees.</p>
-    </div>
   </div>
 </section>
 

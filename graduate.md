@@ -55,11 +55,6 @@ has_contact: true
       <h3>研究場所は自由</h3>
       <p>学生室や図書館を利用できます。理系の大学院のような全員が常駐する研究室はないため、自宅や大学など自分に合う場所で研究します。</p>
     </div>
-    <div class="feature">
-      <span class="feature-icon">{% include icon.html name="yen" %}</span>
-      <h3>研究経費</h3>
-      <p>PC代・データ購入費・図書購入費・学会参加費・発表旅費・論文掲載料などは、研究室の予算で可能な限り負担します。</p>
-    </div>
   </div>
 </section>
 
