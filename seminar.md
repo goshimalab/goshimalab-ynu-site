@@ -60,7 +60,7 @@ has_contact: true
 
 株価や金利などの金融データを題材に、投資理論や資産価格が決まるしくみを学びます。理論を学ぶだけでなく、実際のデータを使って「本当にそうなっているか」を確かめる実証分析を重視します。扱うテーマの例は次のとおりです（ファイナンスという学問の全体像は「<a href="{{ '/finance/' | relative_url }}">ファイナンスとは</a>」をご覧ください）。
 
-<div class="features features-3">
+<div class="features">
   <div class="feature">
     <h3>投資のリスクを測る</h3>
     <p>株式などの資産がどれくらい値動きするか、損失がどの程度起こりうるかを数値で表す方法を学びます。</p>
@@ -81,7 +81,7 @@ has_contact: true
 <section class="band" id="datascience">
   <h2><span class="en">Data Science</span>学ぶ内容②　データサイエンス</h2>
   <p>データから意味のある情報を取り出すための手法を学びます。手法の考え方を理解したうえで、実際にプログラムを書いて分析できるようになることを目指します。</p>
-  <div class="features features-3">
+  <div class="features">
     <div class="feature">
       <span class="feature-icon">{% include icon.html name="chart" %}</span>
       <h3>統計学・計量経済学</h3>

@@ -279,7 +279,7 @@ svg { width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 1
 /* ---------- Home: 2つの入口 ---------- */
 .paths {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  grid-template-columns: minmax(0, 1fr);
   gap: 24px;
   margin: 8px 0;
 }
@@ -319,11 +319,10 @@ svg { width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 1
 /* ---------- Feature cards ---------- */
 .features {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  grid-template-columns: minmax(0, 1fr);
   gap: 20px;
   margin: 24px 0;
 }
-.features-3 { grid-template-columns: repeat(3, 1fr); }
 
 .feature {
   background: #fff;
@@ -352,7 +351,7 @@ svg { width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 1
 .band .feature .example { background: var(--bg-soft); }
 
 /* ---------- Roadmap（学部） ---------- */
-.roadmap { list-style: none; padding: 0 !important; margin: 32px 0; display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+.roadmap { list-style: none; padding: 0 !important; margin: 32px 0; display: grid; gap: 20px; grid-template-columns: minmax(0, 1fr); }
 .roadmap li {
   position: relative;
   margin: 0 !important;
