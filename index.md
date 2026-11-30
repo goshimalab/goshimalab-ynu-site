@@ -2,63 +2,68 @@
 layout: default
 title: ホーム
 permalink: /
-eyebrow: Finance
+eyebrow: 横浜国立大学 五島研究室
 hero: '<span>金融市場を、</span><span>データで読み解く。</span>'
-hero_lead: 横浜国立大学 五島研究室は、金融市場や企業を対象に、ファイナンスの実証研究を行っています。
+hero_lead: 株価や金利などのデータを使い、資産価格の決まり方や投資のリスクを研究するファイナンスの研究室です。
 has_contact: true
 ---
 
-<nav class="page-directory" aria-labelledby="home-directory-heading">
-  <h2 id="home-directory-heading">対象別のご案内</h2>
-  <ul>
-    <li><a href="{{ '/seminar/' | relative_url }}">学部ゼミ</a> <span>ゼミの活動・選考</span></li>
-    <li><a href="{{ '/graduate/' | relative_url }}">大学院（修士・博士）</a> <span>研究指導・入試</span></li>
-    <li><a href="{{ '/professional/' | relative_url }}">社会人の方へ</a> <span>仕事と研究の両立</span></li>
-    <li><a href="{{ '/industry/' | relative_url }}">企業・団体の方へ</a> <span>共同研究・講演のご相談</span></li>
-    <li lang="en"><a href="{{ '/en/graduate/' | relative_url }}">Graduate School in English</a> <span>For international applicants</span></li>
+<nav class="home-guide" aria-label="学部ゼミ・大学院のご案内">
+  <ul class="home-guide-list">
+    <li>
+      <a class="home-guide-link" href="{{ '/seminar/' | relative_url }}">
+        <strong>学部ゼミ</strong>
+        <span>学ぶテーマ・3年間の活動・選考</span>
+      </a>
+    </li>
+    <li>
+      <a class="home-guide-link" href="{{ '/graduate/' | relative_url }}">
+        <strong>大学院（修士・博士）</strong>
+        <span>研究テーマ・研究指導・入試</span>
+      </a>
+      <ul class="home-guide-related">
+        <li><a href="{{ '/professional/' | relative_url }}">社会人の方へ</a></li>
+        <li lang="en"><a href="{{ '/en/graduate/' | relative_url }}">Graduate School in English</a></li>
+      </ul>
+    </li>
   </ul>
 </nav>
+<p class="home-company" id="industry"><a href="{{ '/industry/' | relative_url }}">企業・団体の方へ</a> <span>共同研究・講演などのご相談</span></p>
 
-<h2 id="research">研究内容</h2>
-
-ファイナンスの実証研究に取り組んでいます。主な研究テーマは次のとおりです。
+<h2 id="research">ファイナンスの研究テーマ</h2>
 
 <dl class="home-research">
   <div>
-    <dt>資産価格と市場リスク</dt>
-    <dd>株式・債券・為替・暗号資産などの金融市場を対象に、資産価格の決まり方やリスクの計測、市場間の連動性、投資家の行動、金融政策が市場に与える影響などを実証的に分析します。</dd>
+    <dt>資産価格はどう決まり、投資にはどんなリスクがあるか？</dt>
+    <dd>株式や債券、為替などのデータから、価格の変動や市場間の連動を分析します。</dd>
   </div>
   <div>
-    <dt>ESG・気候変動</dt>
-    <dd>環境・社会・ガバナンス（ESG）への取り組みや気候変動が、企業の価値やパフォーマンス、金融市場にどのような影響を与えるのかを分析します。サステナブルファイナンスや気候変動リスクの計測などに取り組んでいます。</dd>
+    <dt>気候変動は株式の評価にどう影響するか？</dt>
+    <dd>気候変動のリスクや企業の環境への取り組みが、企業価値や金融市場にどう反映されるかを調べます。</dd>
   </div>
   <div>
-    <dt>ニュース・企業開示と金融市場</dt>
-    <dd>ニュース記事や企業の開示資料、SNS などのテキストデータを自然言語処理や機械学習で分析し、市場のセンチメントや景況感を数値化して、株価や企業業績、マクロ経済との関係を明らかにします。</dd>
+    <dt>ニュースや企業開示は株価にどう関係するか？</dt>
+    <dd>ニュース記事や企業の開示資料を分析し、記事や開示の内容と株価や企業業績との関係を調べます。</dd>
   </div>
 </dl>
 
-<p>研究業績の一覧は <a href="https://researchmap.jp/keiichi-goshima">researchmap</a> をご覧ください。</p>
+<p><a href="{{ '/finance/' | relative_url }}">ファイナンスとは</a> · <a href="https://researchmap.jp/keiichi-goshima">研究業績（researchmap）</a></p>
 
-<h2>学部ゼミで学べること</h2>
+{% assign latest_publications = site.data.publications | first %}
+{% if latest_publications.items.size > 0 %}
+<h2>学生の研究発表</h2>
 
-<p>学部ゼミでは<a href="{{ '/seminar/#finance' | relative_url }}">ファイナンス</a>を学びます。株価や金利などの実際のデータを使って、投資や金融市場のしくみを考えます。</p>
-
-<h3>ゼミで扱うテーマの例</h3>
-
-<ul>
-  <li>投資のリスクを測る</li>
-  <li>資産価格を予測する</li>
-  <li>気候変動と金融市場</li>
+<ul class="home-presentations">
+  {% for publication in latest_publications.items limit: 2 %}
+  <li>
+    <strong>{{ publication.title | escape }}</strong>
+    <span>{{ publication.venue | escape }}{% if publication.date %}（{{ publication.date | escape }}）{% endif %}</span>
+  </li>
+  {% endfor %}
 </ul>
 
-<p>こうしたテーマを題材に、論文を読み、問いを立て、データで検証し、学外で発表するまでの<a href="{{ '/seminar/#research' | relative_url }}">研究の進め方</a>も学びます。</p>
-
-<p><a href="{{ '/finance/' | relative_url }}">ファイナンスとは</a></p>
-
-<h2 id="industry">企業の方へ</h2>
-
-企業・金融機関・官公庁の皆さまから、共同研究・受託研究、学術指導、顧問・社外委員、講演・社内研修などのご相談を承っています。<a href="{{ '/industry/' | relative_url }}">連携メニューとご相談の流れ</a>をご覧ください。
+<p><a href="{{ '/seminar/#results' | relative_url }}">ゼミ生の研究発表一覧</a></p>
+{% endif %}
 
 <h2>お知らせ</h2>
 
@@ -68,19 +73,8 @@ has_contact: true
 {% endfor %}
 </ul>
 
-<h2>研究室の概要</h2>
+<h2>教員紹介</h2>
 
-<div class="table-wrap">
-<table class="compare info">
-  <tbody>
-    <tr><th>名称</th><td>横浜国立大学 五島研究室</td></tr>
-    <tr><th>教員</th><td><a href="{{ '/teacher/' | relative_url }}">五島 圭一</a>（大学院国際社会科学研究院 准教授）</td></tr>
-    <tr><th>学部</th><td>経営学部（学部ゼミ）</td></tr>
-    <tr><th>大学院</th><td>国際社会科学府（修士課程・博士後期課程）、先進実践学環（修士課程）</td></tr>
-    <tr><th>研究分野</th><td>ファイナンス（投資理論、ESG・気候変動、テキストデータを用いた金融市場の分析）</td></tr>
-    <tr><th>学部ゼミ生</th><td>4年生 7名、3年生 3名（2026年）</td></tr>
-  </tbody>
-</table>
-</div>
+<p><a href="{{ '/teacher/' | relative_url }}">五島 圭一</a>（横浜国立大学 大学院国際社会科学研究院 准教授）</p>
 
 {% include contact.html text="共同研究・取材・講演のご相談（詳しくは「企業の方へ」をご覧ください）や、ゼミ・大学院進学に関するご質問は、下記のメールアドレスまでご連絡ください。" %}

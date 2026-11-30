@@ -8,6 +8,8 @@ eyebrow: Graduate School
 hero: '<span>Graduate School</span>'
 hero_lead: Information for prospective master's and doctoral students, including international students. We welcome students from diverse academic backgrounds and professional experiences, from both inside and outside YNU.
 page_links:
+  - label: Research Topics and Methods
+    url: /en/graduate/#themes
   - label: Admission
     url: /en/graduate/#admission
   - label: How to Apply
@@ -34,42 +36,6 @@ The Goshima Lab welcomes students who are eager to conduct research in **finance
   <p class="callout-title">We do not proofread application documents</p>
   <p>To keep the admissions process fair, we <strong>do not review, proofread, or pre-check research plans or any other application documents</strong>. We are happy to discuss the direction of your research topic and its fit with the lab in a preliminary meeting.</p>
 </div>
-
-<h2>Research Supervision</h2>
-
-<div class="features">
-  <div class="feature">
-    <span class="feature-icon">{% include icon.html name="chat" %}</span>
-    <h3>Meetings</h3>
-    <p>Research progresses through meetings held about once a week: group meetings for master's students and individual meetings for doctoral students. Online meetings are also available for working professionals.</p>
-  </div>
-  <div class="feature">
-    <span class="feature-icon">{% include icon.html name="paper" %}</span>
-    <h3>Presentations &amp; Publications</h3>
-    <p>Students aim to present at domestic and international conferences and to submit papers to peer-reviewed journals. Doctoral students are required to present regularly at conferences and workshops.</p>
-  </div>
-  <div class="feature">
-    <span class="feature-icon">{% include icon.html name="award" %}</span>
-    <h3>Research Topics</h3>
-    <p>Students choose a finance research topic based on their interests. See <a href="#themes">examples of topics and methods</a>.</p>
-  </div>
-</div>
-
-<section class="band">
-  <h2>Research Environment</h2>
-  <div class="features">
-    <div class="feature">
-      <span class="feature-icon">{% include icon.html name="clock" %}</span>
-      <h3>No Core Hours</h3>
-      <p>You can conduct research on a schedule that suits your lifestyle.</p>
-    </div>
-    <div class="feature">
-      <span class="feature-icon">{% include icon.html name="home" %}</span>
-      <h3>Work Anywhere</h3>
-      <p>Student rooms and the library are available. Unlike labs in science and engineering, there is no lab room where everyone is stationed, so you can work wherever suits you, at home or on campus.</p>
-    </div>
-  </div>
-</section>
 
 <h2 id="themes">Examples of Research Topics and Methods</h2>
 
@@ -109,6 +75,56 @@ Research topics are set according to each student's interests. Examples of topic
       <li>News articles, corporate disclosures, and social media</li>
     </ul>
   </div>
+</div>
+
+<h2>Research Supervision</h2>
+
+<div class="features">
+  <div class="feature">
+    <span class="feature-icon">{% include icon.html name="chat" %}</span>
+    <h3>Meetings</h3>
+    <p>Research progresses through meetings held about once a week: group meetings for master's students and individual meetings for doctoral students. Online meetings are also available for working professionals.</p>
+  </div>
+  <div class="feature">
+    <span class="feature-icon">{% include icon.html name="paper" %}</span>
+    <h3>Presentations &amp; Publications</h3>
+    <p>Students aim to present at domestic and international conferences and to submit papers to peer-reviewed journals. Doctoral students are required to present regularly at conferences and workshops.</p>
+  </div>
+  <div class="feature">
+    <span class="feature-icon">{% include icon.html name="award" %}</span>
+    <h3>Research Topics</h3>
+    <p>Students choose a finance research topic based on their interests. See <a href="#themes">examples of topics and methods</a>.</p>
+  </div>
+</div>
+
+<section class="band">
+  <h2>Research Environment</h2>
+  <div class="features">
+    <div class="feature">
+      <span class="feature-icon">{% include icon.html name="clock" %}</span>
+      <h3>No Core Hours</h3>
+      <p>You can conduct research on a schedule that suits your lifestyle.</p>
+    </div>
+    <div class="feature">
+      <span class="feature-icon">{% include icon.html name="home" %}</span>
+      <h3>Work Anywhere</h3>
+      <p>Student rooms and the library are available. Unlike labs in science and engineering, there is no lab room where everyone is stationed, so you can work wherever suits you, at home or on campus.</p>
+    </div>
+  </div>
+</section>
+
+<h2>Research in the Master's and Doctoral Programs</h2>
+
+<div class="course" id="master">
+  <h3><span class="course-badge">MASTER'S PROGRAM</span><br>Master's Program</h3>
+  <p>Students hold group meetings about once a week toward writing their master's thesis. You can choose a topic based on your interests, but since the program lasts only two years, having a topic in mind before enrollment will make your student life more fulfilling. Presentations at domestic and international conferences are encouraged; as a guideline, students present at a conference toward the end of the first year and submit to a peer-reviewed journal in the summer to autumn of the second year.</p>
+  <p>Students from other seminars and from faculties other than business administration are also welcome.</p>
+</div>
+
+<div class="course" id="doctor">
+  <h3><span class="course-badge">DOCTORAL PROGRAM</span><br>Doctoral Program</h3>
+  <p>Publication in a peer-reviewed journal is required to obtain a doctoral degree. Toward publication, research proceeds through individual meetings adapted to each student's circumstances and pace (with online meetings for working professionals). With a view to future academic careers, regular presentations at conferences and workshops are required. The degree awarded is a Doctor of Philosophy in Business Administration or a Doctor of Philosophy.</p>
+  <p><strong>For the doctoral program, matching with the supervisor (research topic and supervision style) is essential, so a preliminary meeting is strongly recommended.</strong></p>
 </div>
 
 <h2>Prerequisite Knowledge and Skills</h2>
@@ -274,20 +290,6 @@ Before applying, you are welcome to contact us about the direction of your resea
   <li>Outline of your research plan</li>
   <li>A brief description of your Japanese proficiency (for example, how you studied Japanese; a JLPT result if you have one, although a certificate is not required)</li>
 </ul>
-
-<h2>Research in the Master's and Doctoral Programs</h2>
-
-<div class="course" id="master">
-  <h3><span class="course-badge">MASTER'S PROGRAM</span><br>Master's Program</h3>
-  <p>Students hold group meetings about once a week toward writing their master's thesis. You can choose a topic based on your interests, but since the program lasts only two years, having a topic in mind before enrollment will make your student life more fulfilling. Presentations at domestic and international conferences are encouraged; as a guideline, students present at a conference toward the end of the first year and submit to a peer-reviewed journal in the summer to autumn of the second year.</p>
-  <p>Students from other seminars and from faculties other than business administration are also welcome.</p>
-</div>
-
-<div class="course" id="doctor">
-  <h3><span class="course-badge">DOCTORAL PROGRAM</span><br>Doctoral Program</h3>
-  <p>Publication in a peer-reviewed journal is required to obtain a doctoral degree. Toward publication, research proceeds through individual meetings adapted to each student's circumstances and pace (with online meetings for working professionals). With a view to future academic careers, regular presentations at conferences and workshops are required. The degree awarded is a Doctor of Philosophy in Business Administration or a Doctor of Philosophy.</p>
-  <p><strong>For the doctoral program, matching with the supervisor (research topic and supervision style) is essential, so a preliminary meeting is strongly recommended.</strong></p>
-</div>
 
 <h2 id="cost">Tuition and Financial Support</h2>
 

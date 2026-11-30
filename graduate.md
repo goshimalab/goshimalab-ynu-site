@@ -7,6 +7,8 @@ eyebrow: Graduate School
 hero: '<span>大学院</span>'
 hero_lead: 修士課程（博士前期課程）・博士後期課程の案内です。学内・学外、文系・理系を問わず、多様なアカデミック・バックグラウンドや実務経験を持つ学生を歓迎します。
 page_links:
+  - label: 研究テーマと手法
+    url: /graduate/#themes
   - label: 入試方式
     url: /graduate/#admission
   - label: 出願までの流れ
@@ -21,42 +23,6 @@ has_contact: true
 <h2>大学院進学を考えている方へ</h2>
 
 五島研究室では、ファイナンスの研究に意欲的に取り組みたい方を歓迎します。学内・学外、文系・理系を問わず、社会人の方も含め、多様なバックグラウンドを持つ方の進学を歓迎しています（社会人の方は「<a href="{{ '/professional/' | relative_url }}">社会人の方へ</a>」もご覧ください）。出願にあたって、事前の許可は特に必要ありません。研究テーマの方向性や進学に関する質問などについて面談を希望される場合は、遠慮なくご連絡ください。ファイナンスを専門的に学んだことがない方は、「<a href="{{ '/finance/' | relative_url }}">ファイナンスとは</a>」もご覧ください。
-
-<h2>研究指導</h2>
-
-<div class="features">
-  <div class="feature">
-    <span class="feature-icon">{% include icon.html name="chat" %}</span>
-    <h3>ミーティング</h3>
-    <p>週1回を目安に、修士はグループ、博士は個別のミーティングを行い、研究を進めます。社会人の場合はオンラインのミーティングも活用します。</p>
-  </div>
-  <div class="feature">
-    <span class="feature-icon">{% include icon.html name="paper" %}</span>
-    <h3>学会発表と論文投稿</h3>
-    <p>国内外の学会・研究会での発表と、査読付学術雑誌への投稿を目指します。博士後期課程では、学会や研究会での定期的な報告を義務付けています。</p>
-  </div>
-  <div class="feature">
-    <span class="feature-icon">{% include icon.html name="award" %}</span>
-    <h3>研究テーマ</h3>
-    <p>ファイナンスの分野で、各自の関心に基づいて設定します。扱うテーマと手法の例は<a href="#themes">下記</a>のとおりです。</p>
-  </div>
-</div>
-
-<section class="band">
-  <h2>研究環境</h2>
-  <div class="features">
-    <div class="feature">
-      <span class="feature-icon">{% include icon.html name="clock" %}</span>
-      <h3>コアタイムなし</h3>
-      <p>自身の生活リズムに合ったスケジュールで研究を進められます。</p>
-    </div>
-    <div class="feature">
-      <span class="feature-icon">{% include icon.html name="home" %}</span>
-      <h3>研究場所は自由</h3>
-      <p>学生室や図書館を利用できます。理系の大学院のような全員が常駐する研究室はないため、自宅や大学など自分に合う場所で研究します。</p>
-    </div>
-  </div>
-</section>
 
 <h2 id="themes">研究テーマと手法の例</h2>
 
@@ -96,6 +62,57 @@ has_contact: true
       <li>ニュース記事・企業開示資料・SNS</li>
     </ul>
   </div>
+</div>
+
+<h2>研究指導</h2>
+
+<div class="features">
+  <div class="feature">
+    <span class="feature-icon">{% include icon.html name="chat" %}</span>
+    <h3>ミーティング</h3>
+    <p>週1回を目安に、修士はグループ、博士は個別のミーティングを行い、研究を進めます。社会人の場合はオンラインのミーティングも活用します。</p>
+  </div>
+  <div class="feature">
+    <span class="feature-icon">{% include icon.html name="paper" %}</span>
+    <h3>学会発表と論文投稿</h3>
+    <p>国内外の学会・研究会での発表と、査読付学術雑誌への投稿を目指します。博士後期課程では、学会や研究会での定期的な報告を義務付けています。</p>
+  </div>
+  <div class="feature">
+    <span class="feature-icon">{% include icon.html name="award" %}</span>
+    <h3>研究テーマ</h3>
+    <p>ファイナンスの分野で、各自の関心に基づいて設定します。扱うテーマと手法の例は<a href="#themes">下記</a>のとおりです。</p>
+  </div>
+</div>
+
+<section class="band">
+  <h2>研究環境</h2>
+  <div class="features">
+    <div class="feature">
+      <span class="feature-icon">{% include icon.html name="clock" %}</span>
+      <h3>コアタイムなし</h3>
+      <p>自身の生活リズムに合ったスケジュールで研究を進められます。</p>
+    </div>
+    <div class="feature">
+      <span class="feature-icon">{% include icon.html name="home" %}</span>
+      <h3>研究場所は自由</h3>
+      <p>学生室や図書館を利用できます。理系の大学院のような全員が常駐する研究室はないため、自宅や大学など自分に合う場所で研究します。</p>
+    </div>
+  </div>
+</section>
+
+<h2>修士課程と博士後期課程での研究</h2>
+
+<div class="course" id="master">
+  <h3><span class="course-badge">MASTER'S PROGRAM</span><br>修士課程（博士前期課程）</h3>
+  <p>修士論文の執筆に向けて、週1回を目安にグループミーティングを行います。研究テーマは各自の関心に基づいて選べますが、2年間しかないため、入学前にある程度固まっていると充実した学生生活を送れます。国内外の学会や研究会での発表も推奨しており、修士1年の終わり頃に学会発表、修士2年の夏〜秋頃に査読付学術雑誌への投稿を目安としています。</p>
+  <p>他ゼミや経営学部以外の学部からの進学希望者も歓迎します。</p>
+</div>
+
+<div class="course" id="doctor">
+  <h3><span class="course-badge">DOCTORAL PROGRAM</span><br>博士後期課程</h3>
+  <p>博士号の取得には査読付学術雑誌への掲載が必要です。掲載に向けて、各学生の事情やペースに合わせて（社会人の場合はオンラインミーティングも活用しながら）個別ミーティングで研究を進めます。将来のアカデミアへの就職も見据えて、学会や研究会での定期的な報告を義務付けています。請求できる学位は、博士（経営学）または博士（学術）です。</p>
+  <p>他大学からの進学希望者で、日本学術振興会の特別研究員（DC1）への応募を考えている方は対応しますので、余裕を持ってご連絡ください。</p>
+  <p><strong>博士後期課程は指導教員とのマッチング（研究テーマや指導方針）が重要なため、事前面談を強くお勧めします。</strong></p>
 </div>
 
 <h2>前提とする知識・スキル</h2>
@@ -223,21 +240,6 @@ has_contact: true
 </ul>
 
 <p class="muted">出典：<a href="https://www.b.ynu.ac.jp/admission/master/index.html">国際社会科学府 経営学専攻 博士課程前期入試</a>、<a href="https://www.b.ynu.ac.jp/admission/doctoral/index.html">同 博士課程後期入試</a>、<a href="https://ynuifgs.ynu.ac.jp/admissions/">先進実践学環 入試情報</a>（2026年9月確認）</p>
-
-<h2>修士課程と博士後期課程での研究</h2>
-
-<div class="course" id="master">
-  <h3><span class="course-badge">MASTER'S PROGRAM</span><br>修士課程（博士前期課程）</h3>
-  <p>修士論文の執筆に向けて、週1回を目安にグループミーティングを行います。研究テーマは各自の関心に基づいて選べますが、2年間しかないため、入学前にある程度固まっていると充実した学生生活を送れます。国内外の学会や研究会での発表も推奨しており、修士1年の終わり頃に学会発表、修士2年の夏〜秋頃に査読付学術雑誌への投稿を目安としています。</p>
-  <p>他ゼミや経営学部以外の学部からの進学希望者も歓迎します。</p>
-</div>
-
-<div class="course" id="doctor">
-  <h3><span class="course-badge">DOCTORAL PROGRAM</span><br>博士後期課程</h3>
-  <p>博士号の取得には査読付学術雑誌への掲載が必要です。掲載に向けて、各学生の事情やペースに合わせて（社会人の場合はオンラインミーティングも活用しながら）個別ミーティングで研究を進めます。将来のアカデミアへの就職も見据えて、学会や研究会での定期的な報告を義務付けています。請求できる学位は、博士（経営学）または博士（学術）です。</p>
-  <p>他大学からの進学希望者で、日本学術振興会の特別研究員（DC1）への応募を考えている方は対応しますので、余裕を持ってご連絡ください。</p>
-  <p><strong>博士後期課程は指導教員とのマッチング（研究テーマや指導方針）が重要なため、事前面談を強くお勧めします。</strong></p>
-</div>
 
 <h2 id="cost">学費と経済的支援</h2>
 

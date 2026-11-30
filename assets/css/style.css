@@ -264,9 +264,39 @@ main.container { max-width: calc(50rem + 40px); }
 }
 .page-directory a { display: block; font-weight: 700; }
 .page-directory span { display: block; color: var(--muted); font-size: 0.875rem; }
+
+/* ---------- Home ---------- */
+.hero-home { padding-block: clamp(24px, 5vw, 56px); }
+.hero-home .hero-eyebrow { letter-spacing: 0.06em; }
+.hero-home + .container .content { padding-top: 20px; }
+.home-guide .home-guide-list,
+.home-guide .home-guide-related,
+.content .home-presentations { list-style: none; margin: 0; padding: 0; }
+.home-guide-list > li,
+.home-presentations > li { margin: 0; }
+.home-guide-list > li + li { margin-top: 10px; }
+.home-guide-link {
+  display: block;
+  padding: 12px 16px;
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--blue);
+  border-radius: 8px;
+  background: var(--bg-soft);
+  text-decoration: none;
+}
+.home-guide-link:hover { background: var(--blue-light); }
+.home-guide-link strong { color: var(--navy); font-size: 1.125rem; text-decoration: underline; }
+.home-guide-link span,
+.home-company span,
+.home-presentations span { display: block; color: var(--muted); font-size: 0.875rem; }
+.home-guide .home-guide-related { padding: 6px 16px; }
+.home-guide-related a { display: inline-block; padding-block: 4px; }
+.home-company { margin: 12px 0 0; padding: 12px 0; border-top: 1px solid var(--line); }
+.home-company a { font-weight: 700; }
 .home-research > div { padding: 12px 0; border-bottom: 1px solid var(--line); }
 .home-research dt { color: var(--navy); font-weight: 700; }
 .home-research dd { margin: 4px 0 0; }
+.home-presentations > li { padding: 12px 0; border-bottom: 1px solid var(--line); }
 
 /* 全幅の帯 */
 .band {
