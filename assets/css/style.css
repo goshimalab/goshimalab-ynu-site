@@ -163,7 +163,7 @@ svg { width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 1
 }
 
 
-.hero-home { padding: 110px 0 100px; }
+.hero-home { padding: clamp(32px, 6vw, 64px) 0; }
 
 /* 背景の折れ線（データっぽい装飾） */
 .hero::after {
@@ -266,6 +266,27 @@ svg { width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 1
 .lead { font-size: 1.08rem; }
 .center { text-align: center; }
 .muted { color: var(--muted); font-size: 0.92rem; }
+
+/* ---------- Home ---------- */
+.hero-home .container { max-width: calc(50rem + 40px); }
+.hero + .container .home-content {
+  max-width: 50rem;
+  margin-inline: auto;
+  padding-top: 32px;
+}
+.content.home-content h2 { margin: 48px 0 16px; }
+.content.home-content .home-directory h2 { margin-top: 0; }
+.home-directory ul { list-style: none; margin: 0; padding: 0; }
+.home-directory li {
+  margin: 0;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--line);
+}
+.home-directory a { display: block; font-weight: 700; }
+.home-directory span { display: block; color: var(--muted); font-size: 0.875rem; }
+.home-research > div { padding: 12px 0; border-bottom: 1px solid var(--line); }
+.home-research dt { color: var(--navy); font-weight: 700; }
+.home-research dd { margin: 4px 0 0; }
 
 /* 全幅の帯 */
 .band {
@@ -594,7 +615,7 @@ svg { width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 1
 }
 
 @media (max-width: 860px) {
-  .hero, .hero-home { padding: 64px 0 60px; }
+  .hero:not(.hero-home) { padding: 64px 0 60px; }
   .content h2 { margin-top: 56px; }
   .band { margin-top: 56px; padding-block: 48px; }
   .path { padding: 28px 24px 24px; }
