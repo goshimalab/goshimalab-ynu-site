@@ -6,28 +6,23 @@ hero_style: navy
 eyebrow: What is Finance?
 hero: '<span>ファイナンスとは</span>'
 hero_lead: ファイナンスは、お金とリスクにかかわる意思決定と、それを支える金融市場のしくみを研究する学問です。
-hero_buttons:
+page_links:
   - label: 2つの柱
     url: /finance/#pillars
-    style: white
-  - label: データサイエンスとの関係
-    url: /finance/#datascience
-    style: ghost
   - label: 学んだことが活きる進路
     url: /finance/#careers
-    style: ghost
 description: ファイナンスがどのような学問なのかを、投資理論とコーポレートファイナンスという2つの柱を中心に、これから学ぶ学生向けに紹介します。
 has_contact: true
 ---
 
-<h2><span class="en">Overview</span>ファイナンスという学問</h2>
+<h2>ファイナンスという学問</h2>
 
 ファイナンスは、「限られたお金を、不確実な将来に向けて、どう配分するか」を考える学問です。個人が資産をどう運用するか、企業が事業のための資金をどう集めて何に使うか、そして株式や債券の価格が金融市場でどのように決まるのかを、理論とデータの両面から研究します。
 
 経営学・経済学の一分野として発展してきましたが、統計学・数学・計算機科学とも深く結びついています。1990年（ポートフォリオ理論、資産価格理論、企業の資本構成の理論）、2013年（資産価格の実証分析）、2022年（銀行と金融危機の研究）には、ファイナンスの研究者がノーベル経済学賞を受賞しており、学術的にも重要な分野として位置づけられています。
 
 <section class="band" id="pillars">
-  <h2><span class="en">Two Pillars</span>ファイナンスの2つの柱</h2>
+  <h2>ファイナンスの2つの柱</h2>
   <p>ファイナンスは、大きく<strong>投資理論（Investments）</strong>と<strong>コーポレートファイナンス（Corporate Finance）</strong>の2つの分野に分けられます。同じ金融市場を、お金を<strong>出す側</strong>から見るか、お金を<strong>集めて使う側</strong>から見るかの違いです。</p>
   <div class="features">
     <div class="feature">
@@ -46,7 +41,7 @@ has_contact: true
   <p>2つの分野は、表と裏の関係にあります。たとえば、投資家が株式に求めるリターンは、企業から見れば資金を集めるためのコスト（資本コスト）です。そのため、どちらを専門にする場合でも、もう一方の考え方が土台になります。</p>
 </section>
 
-<h2 id="fields"><span class="en">Fields</span>広がる研究分野</h2>
+<h2 id="fields">広がる研究分野</h2>
 
 2つの柱を土台として、両者にまたがる形で次のような分野も盛んに研究されています。
 
@@ -77,7 +72,7 @@ has_contact: true
   </div>
 </div>
 
-<h2><span class="en">Related Fields</span>関連する学問</h2>
+<h2>関連する学問</h2>
 
 <div class="table-wrap">
 <table class="compare info">
@@ -91,13 +86,7 @@ has_contact: true
 </table>
 </div>
 
-<h2 id="datascience"><span class="en">Finance × Data Science</span>なぜデータサイエンスと相性が良いのか</h2>
-
-金融市場は、社会の中でも特にデータが豊富な分野です。株価や為替レートは秒よりも細かい単位で記録され、企業の財務情報やニュース、決算資料なども長期間にわたって蓄積されています。そのためファイナンスは、早くから統計的な手法でデータを分析してきた分野であり、機械学習や自然言語処理といった新しい手法の活用も急速に進んでいます。
-
-五島研究室では、ファイナンスの理論に基づいて問いを立て、データサイエンスの手法で検証するという組み合わせを重視しています。理論と分析手法の両方を身につけることで、「何を分析すべきか」と「どう分析するか」を自分で考えられるようになります。
-
-<h2 id="careers"><span class="en">Careers</span>学んだことが活きる進路</h2>
+<h2 id="careers">学んだことが活きる進路</h2>
 
 <div class="features">
   <div class="feature">
@@ -123,8 +112,8 @@ has_contact: true
 </div>
 
 <section class="band">
-  <h2><span class="en">Study with Us</span>五島研究室でファイナンスを学ぶ</h2>
-  <p>五島研究室では、ファイナンス（投資理論）とデータサイエンスを組み合わせた研究に取り組んでいます。ファイナンスやプログラミングを学んだことがない方も、基礎から学べます。</p>
+  <h2>五島研究室でファイナンスを学ぶ</h2>
+  <p>五島研究室では、投資理論を中心としたファイナンスの実証研究に取り組んでいます。ファイナンスやプログラミングを学んだことがない方も、基礎から学べます。</p>
   <div class="paths">
     <a class="path path-light" href="{{ '/seminar/' | relative_url }}">
       <span class="path-label">経営学部の学部生</span>

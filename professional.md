@@ -5,28 +5,25 @@ permalink: /professional/
 hero_style: navy
 eyebrow: For Working Professionals
 hero: '<span>社会人の方へ</span>'
-hero_lead: 仕事を続けながら博士号の取得を目指す方を歓迎します。実務で得た問題意識を、ファイナンスとデータサイエンスの手法で研究にまとめませんか。
-hero_buttons:
+hero_lead: 仕事を続けながら博士号の取得を目指す方を歓迎します。実務で得た問題意識を出発点に、ファイナンスの実証研究に取り組みます。
+page_links:
   - label: 博士後期課程の進学ルート
     url: /professional/#doctor
-    style: white
   - label: 長期履修制度
     url: /professional/#long-term
-    style: ghost
   - label: 修士課程の制度
     url: /professional/#master
-    style: ghost
 description: 横浜国立大学・五島研究室で、社会人が博士後期課程・修士課程に進学するための制度（社会人入試・長期履修制度など）を案内します。
 has_contact: true
 ---
 
-<h2><span class="en">Welcome</span>社会人の方の進学について</h2>
+<h2>社会人の方の進学について</h2>
 
 五島研究室では、金融機関や事業会社、官公庁などで働きながら、博士後期課程で研究に取り組みたい方を歓迎します。実務の中で生まれた問いは、研究の出発点としてとても価値があります。そうした問いを、ファイナンスの理論とデータ分析の手法で検証し、査読付学術雑誌に掲載される論文としてまとめることを目指します。
 
 このページでは、主に<strong>博士後期課程</strong>への進学を考えている社会人の方に向けて、入試や在学中の制度を紹介します。研究指導の内容や入試の全体像は<a href="{{ '/graduate/' | relative_url }}">大学院のページ</a>もあわせてご覧ください。
 
-<h2 id="doctor"><span class="en">Doctoral Program</span>博士後期課程の進学ルート</h2>
+<h2 id="doctor">博士後期課程の進学ルート</h2>
 
 国際社会科学府 経営学専攻（博士課程後期）には、一般入試と並んで<strong>社会人入試</strong>があります。両者で入学後に履修できる科目は変わりませんが、社会人入試で入学すると、次に紹介する<a href="#long-term">長期履修制度</a>を利用できます。
 
@@ -48,7 +45,7 @@ has_contact: true
   <li>日程や出願資格は年度によって変わります。出願の際は、必ず最新の<a href="https://www.ynu.ac.jp/b/admission/doctoral/index.html">学生募集要項</a>を確認してください。</li>
 </ul>
 
-<h2 id="long-term"><span class="en">Long-term Enrollment</span>長期履修制度</h2>
+<h2 id="long-term">長期履修制度</h2>
 
 仕事を続けながら学ぶ学生のために、標準の修業年限を超えて計画的に履修できる<strong>長期履修制度</strong>があります。
 
@@ -72,7 +69,7 @@ has_contact: true
 
 学費の金額は、<a href="{{ '/graduate/#cost' | relative_url }}">大学院のページの「学費と経済的支援」</a>をご覧ください。
 
-<h2 id="study"><span class="en">Study While Working</span>仕事と研究の両立</h2>
+<h2 id="study">仕事と研究の両立</h2>
 
 <ul class="checklist">
   <li><strong>研究指導はオンラインでも受けられます。</strong>各学生の事情やペースに合わせた個別ミーティングで研究を進め、社会人の方はオンラインのミーティングも活用します。</li>
@@ -80,7 +77,7 @@ has_contact: true
   <li><strong>学会での報告を通じて研究を進めます。</strong>博士号の取得には査読付学術雑誌への論文掲載が必要です。そのため、学会や研究会での定期的な報告を求めています。</li>
 </ul>
 
-<h2><span class="en">Before Applying</span>出願前に準備していただきたいこと</h2>
+<h2>出願前に準備していただきたいこと</h2>
 
 <ol class="steps">
   <li><h3>事前面談</h3><p>博士後期課程では、指導教員とのマッチング（研究テーマや指導方針）が重要です。出願前の面談を強くお勧めします（オンライン可）。なお、入試の公平性を保つため、研究計画書などの出願書類の添削・事前確認は行っていません。</p></li>
@@ -89,11 +86,11 @@ has_contact: true
   <li><h3>英語スコアの準備</h3><p>出願には TOEFL-iBT または TOEIC Listening &amp; Reading の公式スコアが必要です。受験の時期に注意して準備してください。</p></li>
 </ol>
 
-<h2 id="master"><span class="en">Master's Program</span>修士課程（博士前期課程）の制度</h2>
+<h2 id="master">修士課程（博士前期課程）の制度</h2>
 
 修士課程から進学を考えている社会人の方向けに、大学の制度を紹介します。いずれも詳しくは各募集要項をご確認ください。
 
-<div class="table-wrap">
+<div class="table-wrap" tabindex="0" role="region" aria-label="横にスクロールできる表">
 <table class="compare programs">
   <thead><tr><th>制度</th><th>対象</th><th>授業の時間帯</th><th>特徴</th></tr></thead>
   <tbody>

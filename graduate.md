@@ -6,25 +6,23 @@ hero_style: navy
 eyebrow: Graduate School
 hero: '<span>大学院</span>'
 hero_lead: 修士課程（博士前期課程）・博士後期課程の案内です。学内・学外、文系・理系を問わず、多様なアカデミック・バックグラウンドや実務経験を持つ学生を歓迎します。
-hero_buttons:
+page_links:
   - label: 入試方式
     url: /graduate/#admission
-    style: white
   - label: 出願までの流れ
     url: /graduate/#flow
-    style: ghost
   - label: English
     url: /en/graduate/
-    style: ghost
+    lang: en
 description: 横浜国立大学大学院・五島研究室（修士課程・博士後期課程）の案内です。
 has_contact: true
 ---
 
-<h2><span class="en">Welcome</span>大学院進学を考えている方へ</h2>
+<h2>大学院進学を考えている方へ</h2>
 
-五島研究室では、「ファイナンス×データサイエンス」を中心とした研究に意欲的に取り組みたい方を歓迎します。学内・学外、文系・理系を問わず、社会人の方も含め、多様なバックグラウンドを持つ方の進学を歓迎しています（社会人の方は「<a href="{{ '/professional/' | relative_url }}">社会人の方へ</a>」もご覧ください）。出願にあたって、事前の許可は特に必要ありません。研究テーマの方向性や進学に関する質問などについて面談を希望される場合は、遠慮なくご連絡ください。ファイナンスを専門的に学んだことがない方は、「<a href="{{ '/finance/' | relative_url }}">ファイナンスとは</a>」もご覧ください。
+五島研究室では、ファイナンスの研究に意欲的に取り組みたい方を歓迎します。学内・学外、文系・理系を問わず、社会人の方も含め、多様なバックグラウンドを持つ方の進学を歓迎しています（社会人の方は「<a href="{{ '/professional/' | relative_url }}">社会人の方へ</a>」もご覧ください）。出願にあたって、事前の許可は特に必要ありません。研究テーマの方向性や進学に関する質問などについて面談を希望される場合は、遠慮なくご連絡ください。ファイナンスを専門的に学んだことがない方は、「<a href="{{ '/finance/' | relative_url }}">ファイナンスとは</a>」もご覧ください。
 
-<h2><span class="en">Research Training</span>研究指導</h2>
+<h2>研究指導</h2>
 
 <div class="features">
   <div class="feature">
@@ -40,12 +38,12 @@ has_contact: true
   <div class="feature">
     <span class="feature-icon">{% include icon.html name="award" %}</span>
     <h3>研究テーマ</h3>
-    <p>ファイナンス×データサイエンスの範囲で、各自の関心に基づいて設定します。扱うテーマと手法の例は<a href="#themes">下記</a>のとおりです。</p>
+    <p>ファイナンスの分野で、各自の関心に基づいて設定します。扱うテーマと手法の例は<a href="#themes">下記</a>のとおりです。</p>
   </div>
 </div>
 
 <section class="band">
-  <h2><span class="en">Environment</span>研究環境</h2>
+  <h2>研究環境</h2>
   <div class="features">
     <div class="feature">
       <span class="feature-icon">{% include icon.html name="clock" %}</span>
@@ -65,7 +63,7 @@ has_contact: true
   </div>
 </section>
 
-<h2 id="themes"><span class="en">Themes &amp; Methods</span>研究テーマと手法の例</h2>
+<h2 id="themes">研究テーマと手法の例</h2>
 
 研究テーマは各自の関心に基づいて設定します。扱うテーマ・手法・データの例は次のとおりです。
 
@@ -105,7 +103,7 @@ has_contact: true
   </div>
 </div>
 
-<h2><span class="en">Requirements</span>前提とする知識・スキル</h2>
+<h2>前提とする知識・スキル</h2>
 
 出身学部や大学院は問いませんが、研究を進めるために次の知識・スキルを前提としています。また、大学院入学までに、研究テーマについて一定の方向性を定めていただきます。
 
@@ -114,7 +112,7 @@ has_contact: true
   <li>データ分析に関する基礎的なプログラミングスキル（Python・R・Matlab など）</li>
 </ul>
 
-<h2 id="flow"><span class="en">Application</span>出願までの流れ</h2>
+<h2 id="flow">出願までの流れ</h2>
 
 <ol class="steps">
   <li><h3>事前の面談（任意）</h3><p>出願にあたって、事前の許可は特に必要ありません。研究テーマの方向性や進学に関する質問などについて面談を希望される場合は、ご連絡ください（オンライン可）。ただし、入試の公平性を保つため、<strong>研究計画書などの出願書類の添削・事前確認は行っていません</strong>。博士後期課程を希望する場合は、指導教員とのマッチング（研究テーマや指導方針）が重要なため、事前面談を強くお勧めします。</p></li>
@@ -123,7 +121,7 @@ has_contact: true
   <li><h3>出願・入試</h3><p>入学するコースと入試方式を選び、募集要項に従って出願します。修士課程では、内部進学試験・推薦入学試験・特別選抜の利用を勧めています。入試方式と日程は<a href="#admission">下記</a>のとおりです。</p></li>
 </ol>
 
-<h2 id="admission"><span class="en">Admission</span>入試方式</h2>
+<h2 id="admission">入試方式</h2>
 
 以下は **2027年4月入学** の入試の概要です（各募集要項より作成）。日程や出願資格は年度によって変わるため、出願の際は必ず最新の募集要項を確認してください。
 
@@ -138,7 +136,7 @@ has_contact: true
 当研究室には、**国際社会科学府 経営学専攻（博士課程前期）**と**先進実践学環**のどちらからでも配属できます。履修科目や取得学位、入試方式が異なります。
 
 <p class="table-caption">国際社会科学府 経営学専攻（博士課程前期）</p>
-<div class="table-wrap">
+<div class="table-wrap" tabindex="0" role="region" aria-label="横にスクロールできる表">
 <table class="compare admission">
   <thead><tr><th>入試方式</th><th>対象・出願資格の概要</th><th>選抜方法</th><th>日程（2027年4月入学）</th></tr></thead>
   <tbody>
@@ -156,7 +154,7 @@ has_contact: true
 </ul>
 
 <p class="table-caption">先進実践学環</p>
-<div class="table-wrap">
+<div class="table-wrap" tabindex="0" role="region" aria-label="横にスクロールできる表">
 <table class="compare admission">
   <thead><tr><th>入試方式</th><th>対象・出願資格の概要</th><th>選抜方法</th><th>日程（2027年4月入学）</th></tr></thead>
   <tbody>
@@ -175,7 +173,7 @@ has_contact: true
 <h3 id="doctor-admission">博士後期課程</h3>
 
 <p class="table-caption">国際社会科学府 経営学専攻（博士課程後期）</p>
-<div class="table-wrap">
+<div class="table-wrap" tabindex="0" role="region" aria-label="横にスクロールできる表">
 <table class="compare admission">
   <thead><tr><th>入試方式</th><th>対象・出願資格の概要</th><th>選抜方法</th><th>日程</th></tr></thead>
   <tbody>
@@ -191,7 +189,7 @@ has_contact: true
 
 <p class="muted">出典：<a href="https://www.b.ynu.ac.jp/admission/master/index.html">国際社会科学府 経営学専攻 博士課程前期入試</a>、<a href="https://www.b.ynu.ac.jp/admission/doctoral/index.html">同 博士課程後期入試</a>、<a href="https://ynuifgs.ynu.ac.jp/admissions/">先進実践学環 入試情報</a>（2026年9月確認）</p>
 
-<h2><span class="en">Programs</span>修士課程と博士後期課程での研究</h2>
+<h2>修士課程と博士後期課程での研究</h2>
 
 <div class="course" id="master">
   <h3><span class="course-badge">MASTER'S PROGRAM</span><br>修士課程（博士前期課程）</h3>
@@ -206,7 +204,7 @@ has_contact: true
   <p><strong>博士後期課程は指導教員とのマッチング（研究テーマや指導方針）が重要なため、事前面談を強くお勧めします。</strong></p>
 </div>
 
-<h2 id="cost"><span class="en">Tuition &amp; Fees</span>学費と経済的支援</h2>
+<h2 id="cost">学費と経済的支援</h2>
 
 国立大学のため、私立大学の大学院と比べて学費を抑えて進学できます。修士課程・博士後期課程とも、学費は次のとおりです。
 
@@ -225,13 +223,13 @@ has_contact: true
 
 <p class="muted">金額は改定される場合があり、在学中に授業料が改定された場合は新しい授業料が適用されます。出典：<a href="https://www.ynu.ac.jp/campus/expense/payments.html">横浜国立大学 入学料・授業料</a>、<a href="https://www.gakuseisupport.ynu.ac.jp/expense/folder2/">大学院生の入学料・授業料免除</a>（2026年10月確認）</p>
 
-<h2><span class="en">International Students</span>外国人留学生の方へ</h2>
+<h2>外国人留学生の方へ</h2>
 
 大学院のコースワークは日本語で実施されるため、当研究室への配属を希望する外国人留学生には、入試の段階で日本語能力試験（JLPT）N1相当の日本語能力を求めています。
 
 <p>English: <a href="{{ '/en/graduate/' | relative_url }}">Information for Prospective International Students</a></p>
 
-<h2 id="faq"><span class="en">FAQ</span>よくある質問</h2>
+<h2 id="faq">よくある質問</h2>
 
 <div class="faq">
 <details><summary>他大学の大学院と併願しても問題ありませんか？</summary><div><p>はい、問題ありません。また、合格後に進学を辞退することも差し支えありません。進学先の選択は、ご自身の将来の目標に最も適した進路をご選択ください。</p></div></details>

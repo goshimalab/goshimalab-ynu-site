@@ -6,27 +6,23 @@ theme: friendly
 hero_style: navy
 eyebrow: Undergraduate Seminar
 hero: '<span>学部ゼミ</span>'
-hero_lead: 横浜国立大学経営学部の学部生を対象に、投資理論（Investment）×データサイエンス（Data Science）をテーマとした研究活動を行うゼミです。
-hero_buttons:
+hero_lead: 横浜国立大学経営学部の学部生を対象に、ファイナンス（特に投資理論）をテーマとした研究活動を行うゼミです。
+page_links:
   - label: 3年間の活動
     url: /seminar/#activities
-    style: white
   - label: 学ぶ内容
     url: /seminar/#finance
-    style: ghost
   - label: 選考について
     url: /seminar/#selection
-    style: ghost
   - label: よくある質問
     url: /seminar/#faq
-    style: ghost
-description: 横浜国立大学経営学部・五島ゼミ（投資理論×データサイエンス）の案内です。
+description: 横浜国立大学経営学部・五島ゼミ（ファイナンス・投資理論）の案内です。
 has_contact: true
 ---
 
-<h2><span class="en">Overview</span>ゼミの概要</h2>
+<h2>ゼミの概要</h2>
 
-五島ゼミでは、ファイナンスやデータサイエンスに関心を持つ学生の参加を歓迎します。プログラミングやデータ分析の初学者も歓迎します。基礎から一緒に学び、研究に取り組みましょう。
+五島ゼミでは、ファイナンスに関心を持つ学生の参加を歓迎します。プログラミングやデータ分析の初学者も歓迎します。基礎から一緒に学び、研究に取り組みましょう。
 
 2・3年次には、株式市場データや資産価格データを題材として、論文の輪読や分析の実装を通じて、投資理論と実証研究の基本的な方法論を学びます。4年次には、それまでに身につけたファイナンスとデータ分析の知識を活用し、各自の関心に基づいた研究テーマに取り組みます。研究は学術論文を出発点とし、仮説を立て、データに基づいて検証するという実証研究のプロセスを重視します。
 
@@ -36,7 +32,7 @@ has_contact: true
 
 金融市場の理解やデータ分析の技能は、投資銀行、資産運用会社、政府系金融機関など金融業界への就職を考えている学生にとっても役立つものです。
 
-<h2 id="activities"><span class="en">Activities</span>3年間の活動</h2>
+<h2 id="activities">3年間の活動</h2>
 
 <ol class="roadmap">
   <li>
@@ -56,7 +52,7 @@ has_contact: true
   </li>
 </ol>
 
-<h2 id="finance"><span class="en">Finance</span>学ぶ内容①　ファイナンス</h2>
+<h2 id="finance">学ぶ内容①　ファイナンス</h2>
 
 株価や金利などの金融データを題材に、投資理論や資産価格が決まるしくみを学びます。理論を学ぶだけでなく、実際のデータを使って「本当にそうなっているか」を確かめる実証分析を重視します。扱うテーマの例は次のとおりです（ファイナンスという学問の全体像は「<a href="{{ '/finance/' | relative_url }}">ファイナンスとは</a>」をご覧ください）。
 
@@ -78,34 +74,11 @@ has_contact: true
   </div>
 </div>
 
-<section class="band" id="datascience">
-  <h2><span class="en">Data Science</span>学ぶ内容②　データサイエンス</h2>
-  <p>データから意味のある情報を取り出すための手法を学びます。手法の考え方を理解したうえで、実際にプログラムを書いて分析できるようになることを目指します。</p>
-  <div class="features">
-    <div class="feature">
-      <span class="feature-icon">{% include icon.html name="chart" %}</span>
-      <h3>統計学・計量経済学</h3>
-      <p>データの特徴をまとめる方法や推定・検定といった分析の土台に加え、回帰分析や時系列分析など、経済・金融データからある要因の影響を推定する方法を学びます。</p>
-    </div>
-    <div class="feature">
-      <span class="feature-icon">{% include icon.html name="ai" %}</span>
-      <h3>機械学習・自然言語処理</h3>
-      <p>大量のデータからパターンを学習して予測や分類を行う手法（深層学習を含む）と、ニュース記事や企業の開示資料などのテキストを数値化して分析に使う技術を学びます。</p>
-    </div>
-    <div class="feature">
-      <span class="feature-icon">{% include icon.html name="code" %}</span>
-      <h3>プログラミング（Python）</h3>
-      <p>Python を使って、データの収集、整理・加工、分析、結果の可視化までを自分で行えるようにします。</p>
-    </div>
-  </div>
-  <p class="muted">配属時点でこれらを習得している必要はありません。ゼミ活動の中で学びます。</p>
-</section>
-
-<h2 id="data"><span class="en">Data</span>扱うデータ</h2>
+<h2 id="data">扱うデータ</h2>
 
 実際の金融市場や企業に関するデータを分析します。数値のデータだけでなく、文章のデータも扱うことが特徴です。
 
-<div class="table-wrap">
+<div class="table-wrap" tabindex="0" role="region" aria-label="横にスクロールできる表">
 <table class="compare">
   <thead><tr><th>データの種類</th><th>内容</th><th>分析の例</th></tr></thead>
   <tbody>
@@ -116,7 +89,7 @@ has_contact: true
 </table>
 </div>
 
-<h2 id="research"><span class="en">Research Process</span>学ぶ内容③　研究の進め方</h2>
+<h2 id="research">学ぶ内容②　研究の進め方</h2>
 
 知識を身につけるだけでなく、自分で研究を行い、その成果をまとめて発表するまでの一連の過程を経験します。研究は学術論文を出発点とし、仮説を立て、データに基づいて検証するという実証研究の進め方を重視しています。
 
@@ -129,7 +102,7 @@ has_contact: true
 
 <h3>関連する授業</h3>
 
-ゼミの内容と関連する授業の例です。このほか、データサイエンス関連科目を履修するとゼミでの学習の理解が深まります。
+ゼミの内容と関連する授業の例です。
 
 - 統計学基礎
 - データサイエンス・ゼミナール
@@ -137,11 +110,11 @@ has_contact: true
 - 銀行論
 
 <section class="band" id="results">
-  <h2><span class="en">Student Research</span>ゼミ生の研究発表</h2>
+  <h2>ゼミ生の研究発表</h2>
   {% include student-pubs.html %}
 </section>
 
-<h2><span class="en">Graduate Track</span>大学院進学を希望する学生向けの活動</h2>
+<h2>大学院進学を希望する学生向けの活動</h2>
 
 大学院進学を目指す学生のために、通常のゼミ活動とは別に、より本格的な学術研究に取り組む活動を行っています。研究テーマは各自の関心や将来の進路に応じて設定し、教員の個別指導のもとで文献調査、データ分析、論文執筆などを進め、成果を学会や研究会で発表することを目指します。
 
@@ -173,7 +146,7 @@ has_contact: true
 
 <p class="muted">出典：<a href="https://www.ynu.ac.jp/cba/education/five-year/">経営学部 学部・修士5年一貫プログラム</a>（2026年10月確認）</p>
 
-<h2 id="life"><span class="en">Student Life</span>ほかの活動との両立</h2>
+<h2 id="life">ほかの活動との両立</h2>
 
 <ul class="checklist">
   <li><strong>就職活動・インターンシップ</strong>：ゼミと日程が重なった場合は考慮しますので、相談してください。</li>
@@ -181,18 +154,18 @@ has_contact: true
   <li><strong>ゼミ合宿</strong>：基本的に行わない方針です。</li>
 </ul>
 
-<h2 id="selection"><span class="en">Selection</span>選考について</h2>
+<h2 id="selection">選考について</h2>
 
 <ul class="checklist">
   <li>面接による選考を行います。面接では、ゼミの方針と応募者の希望が合っているかどうかを確認するための質問をします。</li>
-  <li>プログラミングの経験や、データサイエンスに関する授業の履修歴は選考には関係ありません。</li>
+  <li>プログラミングの経験や、統計学・データ分析に関する授業の履修歴は選考には関係ありません。</li>
   <li>選考日程は学務を通じてお知らせします。選考に関する質問は、ゼミ説明会のQ&amp;Aの時間に受け付けます。</li>
 </ul>
 
-<h2 id="faq"><span class="en">FAQ</span>よくある質問</h2>
+<h2 id="faq">よくある質問</h2>
 
 <div class="faq">
-<details><summary>機械学習や統計学を勉強したことがないのですが、大丈夫ですか？</summary><div><p>配属時点では必ずしも習得している必要はありません。ゼミ活動の中で勉強しますが、データサイエンス関連科目を履修すると理解が深まります。</p></div></details>
+<details><summary>機械学習や統計学を勉強したことがないのですが、大丈夫ですか？</summary><div><p>配属時点では必ずしも習得している必要はありません。研究に必要な手法はゼミ活動の中で学びます。</p></div></details>
 <details><summary>ゼミの時間以外にどれくらい勉強時間が必要ですか？</summary><div><p>本ゼミでは研究に真剣に向き合う時間を大切にしています。その分、学会発表など実りある経験につながります。また、データサイエンティストやクオンツ、エコノミストなどの専門職を目指すのであれば、勉強時間を確保する必要があります。</p></div></details>
 <details><summary>編入は受け入れてますか？</summary><div><p>受け入れ実績があります。まずはご相談ください（受け入れ元の指導教員の許可が必要です）。</p></div></details>
 </div>

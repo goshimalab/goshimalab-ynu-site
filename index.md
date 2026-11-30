@@ -2,13 +2,13 @@
 layout: default
 title: ホーム
 permalink: /
-eyebrow: Finance × Data Science
+eyebrow: Finance
 hero: '<span>金融市場を、</span><span>データで読み解く。</span>'
-hero_lead: 横浜国立大学 五島研究室は、ファイナンスとデータサイエンスを組み合わせた実証研究を行う研究室です。
+hero_lead: 横浜国立大学 五島研究室は、金融市場や企業を対象に、ファイナンスの実証研究を行っています。
 has_contact: true
 ---
 
-<nav class="home-directory" aria-labelledby="home-directory-heading">
+<nav class="page-directory" aria-labelledby="home-directory-heading">
   <h2 id="home-directory-heading">対象別のご案内</h2>
   <ul>
     <li><a href="{{ '/seminar/' | relative_url }}">学部ゼミ</a> <span>ゼミの活動・選考</span></li>
@@ -21,7 +21,7 @@ has_contact: true
 
 <h2 id="research">研究内容</h2>
 
-計量経済学・統計学と、自然言語処理・機械学習などの計算機科学の手法を組み合わせ、金融市場や経済に関する実証研究を行っています。主な研究テーマは次のとおりです。
+資産価格の決まり方や金融市場のリスクを、実際のデータを使って研究しています。
 
 <dl class="home-research">
   <div>
@@ -33,7 +33,7 @@ has_contact: true
     <dd>環境・社会・ガバナンス（ESG）への取り組みや気候変動が、企業の価値やパフォーマンス、金融市場にどのような影響を与えるのかを分析します。サステナブルファイナンスや気候変動リスクの計測などに取り組んでいます。</dd>
   </div>
   <div>
-    <dt>テキストデータ分析</dt>
+    <dt>ニュース・企業開示と金融市場</dt>
     <dd>ニュース記事や企業の開示資料、SNS などのテキストデータを自然言語処理や機械学習で分析し、市場のセンチメントや景況感を数値化して、株価や企業業績、マクロ経済との関係を明らかにします。</dd>
   </div>
 </dl>
@@ -44,7 +44,6 @@ has_contact: true
 
 <ul>
   <li><a href="{{ '/seminar/#finance' | relative_url }}">ファイナンス</a>。投資のリスクや資産価格を、実際のデータを使って学びます。</li>
-  <li><a href="{{ '/seminar/#datascience' | relative_url }}">データサイエンス</a>。統計学や機械学習を学び、Python で分析します。</li>
   <li><a href="{{ '/seminar/#research' | relative_url }}">研究の進め方</a>。論文を読み、問いを立て、データで検証し、学外で発表します。</li>
 </ul>
 
@@ -71,7 +70,7 @@ has_contact: true
     <tr><th>教員</th><td><a href="{{ '/teacher/' | relative_url }}">五島 圭一</a>（大学院国際社会科学研究院 准教授）</td></tr>
     <tr><th>学部</th><td>経営学部（学部ゼミ）</td></tr>
     <tr><th>大学院</th><td>国際社会科学府（修士課程・博士後期課程）、先進実践学環（修士課程）</td></tr>
-    <tr><th>研究分野</th><td>ファイナンス、データサイエンス、自然言語処理、機械学習</td></tr>
+    <tr><th>研究分野</th><td>ファイナンス（投資理論、ESG・気候変動、テキストデータを用いた金融市場の分析）</td></tr>
     <tr><th>学部ゼミ生</th><td>4年生 7名、3年生 3名（2026年）</td></tr>
   </tbody>
 </table>

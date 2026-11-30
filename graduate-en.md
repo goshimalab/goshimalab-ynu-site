@@ -7,26 +7,23 @@ hero_style: navy
 eyebrow: Graduate School
 hero: '<span>Graduate School</span>'
 hero_lead: Information for prospective master's and doctoral students, including international students. We welcome students from diverse academic backgrounds and professional experiences, from both inside and outside YNU.
-hero_buttons:
+page_links:
   - label: Admission
     url: /en/graduate/#admission
-    style: white
   - label: How to Apply
     url: /en/graduate/#flow
-    style: ghost
   - label: For International Applicants
     url: /en/graduate/#international
-    style: ghost
   - label: 日本語
     url: /graduate/
-    style: ghost
-description: Graduate program information of the Goshima Lab (Finance × Data Science), Yokohama National University, for prospective international students.
+    lang: ja
+description: Graduate program information of the Goshima Lab at Yokohama National University for prospective international students.
 has_contact: true
 ---
 
-<h2><span class="en">Welcome</span>To Prospective Students</h2>
+<h2>To Prospective Students</h2>
 
-The Goshima Lab welcomes students who are eager to conduct research in **Finance × Data Science**. We accept students regardless of their university, their background in humanities or sciences, or whether they are working professionals. No prior permission from the lab is required to apply. If you would like a meeting to discuss the direction of your research topic or to ask about the program, please feel free to contact us (online meetings are available).
+The Goshima Lab welcomes students who are eager to conduct research in **finance**. We accept students regardless of their university, their background in humanities or sciences, or whether they are working professionals. No prior permission from the lab is required to apply. If you would like a meeting to discuss the direction of your research topic or to ask about the program, please feel free to contact us (online meetings are available).
 
 <div class="callout">
   <p class="callout-title">Japanese language requirement</p>
@@ -38,7 +35,7 @@ The Goshima Lab welcomes students who are eager to conduct research in **Finance
   <p>To keep the admissions process fair, we <strong>do not review, proofread, or pre-check research plans or any other application documents</strong>. We are happy to discuss the direction of your research topic and its fit with the lab in a preliminary meeting.</p>
 </div>
 
-<h2><span class="en">Research Training</span>Research Supervision</h2>
+<h2>Research Supervision</h2>
 
 <div class="features">
   <div class="feature">
@@ -54,12 +51,12 @@ The Goshima Lab welcomes students who are eager to conduct research in **Finance
   <div class="feature">
     <span class="feature-icon">{% include icon.html name="award" %}</span>
     <h3>Research Topics</h3>
-    <p>Topics are chosen within Finance × Data Science based on each student's interests. Examples of topics and methods are listed <a href="#themes">below</a>.</p>
+    <p>Students choose a finance research topic based on their interests. See <a href="#themes">examples of topics and methods</a>.</p>
   </div>
 </div>
 
 <section class="band">
-  <h2><span class="en">Environment</span>Research Environment</h2>
+  <h2>Research Environment</h2>
   <div class="features">
     <div class="feature">
       <span class="feature-icon">{% include icon.html name="clock" %}</span>
@@ -79,7 +76,7 @@ The Goshima Lab welcomes students who are eager to conduct research in **Finance
   </div>
 </section>
 
-<h2 id="themes"><span class="en">Themes &amp; Methods</span>Examples of Research Topics and Methods</h2>
+<h2 id="themes">Examples of Research Topics and Methods</h2>
 
 Research topics are set according to each student's interests. Examples of topics, methods, and data are as follows.
 
@@ -119,7 +116,7 @@ Research topics are set according to each student's interests. Examples of topic
   </div>
 </div>
 
-<h2><span class="en">Requirements</span>Prerequisite Knowledge and Skills</h2>
+<h2>Prerequisite Knowledge and Skills</h2>
 
 Your previous faculty or graduate school does not matter, but the following are assumed in order to conduct research. You are also expected to have a general direction for your research topic by the time you enter the program.
 
@@ -129,7 +126,7 @@ Your previous faculty or graduate school does not matter, but the following are 
   <li>Basic programming skills for data analysis (Python, R, Matlab, etc.)</li>
 </ul>
 
-<h2 id="flow"><span class="en">Application</span>How to Apply</h2>
+<h2 id="flow">How to Apply</h2>
 
 <ol class="steps">
   <li><h3>Preliminary meeting (optional)</h3><p>No prior permission from the lab is required to apply. If you would like a meeting to discuss the direction of your research topic or to ask about the program, please contact us (online meetings are available). However, to keep the admissions process fair, <strong>we do not review or proofread research plans or other application documents</strong>. For the doctoral program, matching with the supervisor (research topic and supervision style) is essential, so a preliminary meeting is strongly recommended. International applicants, please see <a href="#inquiry">how to contact us</a>.</p></li>
@@ -138,7 +135,7 @@ Your previous faculty or graduate school does not matter, but the following are 
   <li><h3>Application and examination</h3><p>Choose the program and the examination type, and apply according to the official application guidelines (募集要項). An overview of examination types and schedules is given <a href="#admission">below</a>.</p></li>
 </ol>
 
-<h2 id="admission"><span class="en">Admission</span>Admission</h2>
+<h2 id="admission">Admission</h2>
 
 The following is an overview of the examinations for **April 2027 enrollment**, based on the official application guidelines. Schedules and eligibility may change each year, so be sure to check the latest guidelines before applying. In case of any discrepancy, the official guidelines take precedence.
 
@@ -147,7 +144,7 @@ The following is an overview of the examinations for **April 2027 enrollment**, 
 You can join this lab through either the **Graduate School of International Social Sciences, Department of Business Administration (Master's Program)** or the **Interfaculty Graduate School of Innovative and Practical Studies**. The two differ in coursework, degrees awarded, and examination types.
 
 <p class="table-caption">Graduate School of International Social Sciences, Department of Business Administration (Master's Program)</p>
-<div class="table-wrap">
+<div class="table-wrap" tabindex="0" role="region" aria-label="Scrollable table">
 <table class="compare admission">
   <thead><tr><th>Examination</th><th>Eligibility (summary)</th><th>Selection</th><th>Schedule (April 2027 enrollment)</th></tr></thead>
   <tbody>
@@ -165,7 +162,7 @@ You can join this lab through either the **Graduate School of International Soci
 </ul>
 
 <p class="table-caption">Interfaculty Graduate School of Innovative and Practical Studies</p>
-<div class="table-wrap">
+<div class="table-wrap" tabindex="0" role="region" aria-label="Scrollable table">
 <table class="compare admission">
   <thead><tr><th>Examination</th><th>Eligibility (summary)</th><th>Selection</th><th>Schedule (April 2027 enrollment)</th></tr></thead>
   <tbody>
@@ -184,7 +181,7 @@ You can join this lab through either the **Graduate School of International Soci
 <h3 id="doctor-admission">Doctoral Program</h3>
 
 <p class="table-caption">Graduate School of International Social Sciences, Department of Business Administration (Doctoral Program)</p>
-<div class="table-wrap">
+<div class="table-wrap" tabindex="0" role="region" aria-label="Scrollable table">
 <table class="compare admission">
   <thead><tr><th>Examination</th><th>Eligibility (summary)</th><th>Selection</th><th>Schedule</th></tr></thead>
   <tbody>
@@ -200,7 +197,7 @@ You can join this lab through either the **Graduate School of International Soci
 
 <p class="muted">Sources: <a href="https://www.b.ynu.ac.jp/admission/master/index.html">Department of Business Administration, Master's Program admission</a>, <a href="https://www.b.ynu.ac.jp/admission/doctoral/index.html">Doctoral Program admission</a>, <a href="https://ynuifgs.ynu.ac.jp/admissions/">Interfaculty Graduate School of Innovative and Practical Studies admission</a> (checked September 2026)</p>
 
-<h2 id="international"><span class="en">International Applicants</span>Notes for International Applicants</h2>
+<h2 id="international">Notes for International Applicants</h2>
 
 This section summarizes points in the application guidelines that international applicants often ask about. It is based on the guidelines of the **Graduate School of International Social Sciences, Department of Business Administration** for April 2027 enrollment. The Interfaculty Graduate School has its own guidelines. Requirements may change each year, and the official guidelines always take precedence.
 
@@ -243,7 +240,7 @@ Before applying, you are welcome to contact us about the direction of your resea
   <li>A brief description of your Japanese proficiency (for example, how you studied Japanese; a JLPT result if you have one, although a certificate is not required)</li>
 </ul>
 
-<h2><span class="en">Programs</span>Research in the Master's and Doctoral Programs</h2>
+<h2>Research in the Master's and Doctoral Programs</h2>
 
 <div class="course" id="master">
   <h3><span class="course-badge">MASTER'S PROGRAM</span><br>Master's Program</h3>
@@ -257,7 +254,7 @@ Before applying, you are welcome to contact us about the direction of your resea
   <p><strong>For the doctoral program, matching with the supervisor (research topic and supervision style) is essential, so a preliminary meeting is strongly recommended.</strong></p>
 </div>
 
-<h2 id="cost"><span class="en">Tuition &amp; Fees</span>Tuition and Financial Support</h2>
+<h2 id="cost">Tuition and Financial Support</h2>
 
 As a national university, YNU offers graduate study at a lower cost than most private universities in Japan. The fees are the same for the master's and doctoral programs.
 
@@ -276,7 +273,7 @@ YNU has a tuition exemption program for privately funded international graduate 
 
 <p class="muted">Amounts are subject to revision; if tuition is revised during your enrollment, the new amount applies. Sources: <a href="https://www.ynu.ac.jp/campus/expense/payments.html">YNU Entrance Fee and Tuition</a> (Japanese), <a href="https://www.whystudyat.ynu.ac.jp/international/expenses/index.html">Why Study at YNU? – Expenses</a> (checked October 2026)</p>
 
-<h2 id="faq"><span class="en">FAQ</span>Frequently Asked Questions</h2>
+<h2 id="faq">Frequently Asked Questions</h2>
 
 <div class="faq">
 <details><summary>Can I take the coursework in English?</summary><div><p>No. Coursework in the graduate programs is conducted in Japanese, so Japanese proficiency equivalent to JLPT N1 is required at the time of the entrance examination.</p></div></details>

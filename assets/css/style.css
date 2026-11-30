@@ -154,7 +154,7 @@ svg { width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 1
 .nav-toggle, .nav-toggle-label { display: none; }
 
 /* ---------- Hero ---------- */
-.hero { color: #fff; padding: 88px 0 80px; position: relative; overflow: hidden; }
+.hero { color: #fff; padding: clamp(32px, 6vw, 64px) 0; position: relative; overflow: hidden; }
 
 .hero-navy {
   background:
@@ -162,8 +162,6 @@ svg { width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 1
     linear-gradient(135deg, #0a2c55 0%, #00417e 50%, #005bac 100%);
 }
 
-
-.hero-home { padding: clamp(32px, 6vw, 64px) 0; }
 
 /* 背景の折れ線（データっぽい装飾） */
 .hero::after {
@@ -175,6 +173,8 @@ svg { width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 1
   pointer-events: none;
 }
 
+.hero .container,
+main.container { max-width: calc(50rem + 40px); }
 .hero .container { position: relative; z-index: 1; }
 
 .hero-eyebrow {
@@ -198,8 +198,6 @@ svg { width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 1
 
 
 .hero-lead { margin: 18px 0 0; max-width: 40em; font-size: 1.05rem; opacity: 0.95; }
-
-.hero-buttons { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
 
 /* ---------- Buttons ---------- */
 .btn {
@@ -236,26 +234,15 @@ svg { width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 1
 .page-eyebrow { margin: 0; font-size: 0.8rem; font-weight: 700; letter-spacing: 0.2em; color: var(--accent); text-transform: uppercase; }
 
 .content { padding: 8px 0 80px; }
-.hero + .container .content { padding-top: 56px; }
+.hero + .container .content { padding-top: 32px; }
 
 .content h2 {
-  margin: 72px 0 24px;
+  margin: 48px 0 16px;
   font-size: clamp(1.4rem, 3vw, 1.75rem);
   color: var(--navy);
   line-height: 1.45;
   letter-spacing: 0.03em;
 }
-
-.content h2 .en {
-  display: block;
-  font-size: 0.8rem;
-  font-weight: 700;
-  letter-spacing: 0.2em;
-  color: var(--accent);
-  text-transform: uppercase;
-  margin-bottom: 4px;
-}
-
 
 .content h3 { margin: 32px 0 10px; font-size: 1.15rem; color: var(--navy); }
 
@@ -267,31 +254,24 @@ svg { width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 1
 .center { text-align: center; }
 .muted { color: var(--muted); font-size: 0.92rem; }
 
-/* ---------- Home ---------- */
-.hero-home .container { max-width: calc(50rem + 40px); }
-.hero + .container .home-content {
-  max-width: 50rem;
-  margin-inline: auto;
-  padding-top: 32px;
-}
-.content.home-content h2 { margin: 48px 0 16px; }
-.content.home-content .home-directory h2 { margin-top: 0; }
-.home-directory ul { list-style: none; margin: 0; padding: 0; }
-.home-directory li {
+/* ---------- Page links ---------- */
+.page-directory h2 { margin-top: 0; }
+.page-directory ul { list-style: none; margin: 0; padding: 0; }
+.page-directory li {
   margin: 0;
   padding: 8px 0;
   border-bottom: 1px solid var(--line);
 }
-.home-directory a { display: block; font-weight: 700; }
-.home-directory span { display: block; color: var(--muted); font-size: 0.875rem; }
+.page-directory a { display: block; font-weight: 700; }
+.page-directory span { display: block; color: var(--muted); font-size: 0.875rem; }
 .home-research > div { padding: 12px 0; border-bottom: 1px solid var(--line); }
 .home-research dt { color: var(--navy); font-weight: 700; }
 .home-research dd { margin: 4px 0 0; }
 
 /* 全幅の帯 */
 .band {
-  margin: 72px calc(50% - 50vw) 0;
-  padding: 64px calc(50vw - 50%);
+  margin: 48px calc(50% - 50vw) 0;
+  padding: clamp(24px, 5vw, 40px) calc(50vw - 50%);
   background: var(--bg-soft);
 }
 .band > h2:first-child { margin-top: 0; }
@@ -341,7 +321,7 @@ svg { width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 1
 .features {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
-  gap: 20px;
+  gap: 12px;
   margin: 24px 0;
 }
 
@@ -349,7 +329,7 @@ svg { width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 1
   background: #fff;
   border: 1px solid var(--line);
   border-radius: var(--radius);
-  padding: 26px 24px;
+  padding: 20px;
 }
 .band .feature { border-color: transparent; }
 .feature-icon {
@@ -366,8 +346,8 @@ svg { width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 1
 }
 .band-accent .feature-icon { background: var(--bg-soft); }
 .feature h3 { margin: 0 0 6px !important; font-size: 1.1rem; }
-.feature p { margin: 0; font-size: 0.95rem; color: #3a4650; }
-.feature ul { margin: 10px 0 0; font-size: 0.93rem; color: #3a4650; }
+.feature p { margin: 0; color: #3a4650; }
+.feature ul { margin: 10px 0 0; color: #3a4650; }
 .feature .example { margin-top: 12px; padding: 10px 14px; border-radius: 8px; background: var(--blue-light); font-size: 0.88rem; color: var(--navy); }
 .band .feature .example { background: var(--bg-soft); }
 
@@ -615,9 +595,6 @@ svg { width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 1
 }
 
 @media (max-width: 860px) {
-  .hero:not(.hero-home) { padding: 64px 0 60px; }
-  .content h2 { margin-top: 56px; }
-  .band { margin-top: 56px; padding-block: 48px; }
   .path { padding: 28px 24px 24px; }
   .course { padding: 24px 20px; }
   .news-list li,   .news-date { flex-basis: auto; }
@@ -638,6 +615,12 @@ svg { width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 1
 :lang(en) .compare tbody th { white-space: normal; }
 :lang(en) .compare.admission th:nth-child(1) { width: 11em; }
 :lang(en) .compare.info th { width: 12em; }
+
+@media (max-width: 600px) {
+  .compare.info th,
+  :lang(en) .compare.info th { width: 32%; white-space: normal; }
+  .compare.info th, .compare.info td { padding: 8px; overflow-wrap: anywhere; }
+}
 .notes { font-size: 0.92rem; color: #3a4650; }
 
 .callout { margin: 20px 0 28px; padding: 22px 26px; border-left: 4px solid var(--ynu-blue); background: var(--blue-light); border-radius: 0 var(--radius) var(--radius) 0; }

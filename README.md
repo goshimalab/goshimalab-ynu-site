@@ -47,7 +47,8 @@ assets/img/             ロゴ・favicon
 | `permalink: /seminar/` | 公開URL |
 | `title:` / `description:` | ブラウザのタブ名・検索結果の説明文 |
 | `eyebrow:` | 見出しの上に出る小さな英語ラベル |
-| `hero:` / `hero_lead:` / `hero_buttons:` | ページ上部の大見出し・リード文・ボタン（`hero:` を書かないと簡易見出しになります） |
+| `hero:` / `hero_lead:` | ページ上部の大見出し・リード文（`hero:` を書かないと簡易見出しになります） |
+| `page_links:` | 本文の冒頭に表示する案内リンク（`label:` と `url:`、必要に応じて `lang:`） |
 | `hero_style: navy` | ヒーローの配色 |
 | `theme: friendly` | ページ全体の配色（学部ゼミのみ使用） |
 | `has_contact: true` | 本文末に連絡先ボックスを置くページ（ヘッダーの「お問い合わせ」のリンク先が切り替わります） |
