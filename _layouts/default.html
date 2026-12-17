@@ -19,7 +19,7 @@
 <body class="theme-{{ page.theme | default: 'navy' }}">
   {% include header.html %}
   {% if page.hero %}{% include hero.html %}{% endif %}
-  <main class="container">
+  <main class="container{% if page.program_guide %} program-guide{% endif %}">
     {% unless page.hero %}
     <header class="page-header">
       {% if page.eyebrow %}<p class="page-eyebrow">{{ page.eyebrow }}</p>{% endif %}
