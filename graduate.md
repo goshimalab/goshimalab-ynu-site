@@ -3,9 +3,8 @@ layout: default
 title: 大学院
 permalink: /graduate/
 hero_style: navy
-eyebrow: Graduate School
 hero: '<span>大学院</span>'
-hero_lead: ファイナンスを研究したい修士課程（博士前期課程）・博士後期課程志望の方へ。
+hero_lead: 修士課程・博士後期課程でファイナンスを研究する方へ。出身分野や大学を問わず、社会人も歓迎します。
 program_guide: true
 page_links:
   - label: 研究テーマと手法
@@ -21,10 +20,6 @@ description: 横浜国立大学大学院・五島研究室（修士課程・博�
 has_contact: true
 ---
 
-<h2>大学院進学を考えている方へ</h2>
-
-<p class="lead">学内・学外、文系・理系を問わず、ファイナンスの研究に取り組みたい方を歓迎します。社会人の方も対象です。</p>
-
 <p><a href="{{ '/professional/' | relative_url }}">社会人の方へ</a> · <a href="{{ '/finance/' | relative_url }}">ファイナンスとは</a></p>
 
 <h2 id="themes">研究テーマと手法の例</h2>
@@ -33,7 +28,6 @@ has_contact: true
 
 <div class="features program-grid-three">
   <div class="feature">
-    <span class="feature-icon">{% include icon.html name="chart" %}</span>
     <h3>テーマの例</h3>
     <ul>
       <li>投資リスクの定量分析</li>
@@ -45,7 +39,6 @@ has_contact: true
     </ul>
   </div>
   <div class="feature">
-    <span class="feature-icon">{% include icon.html name="ai" %}</span>
     <h3>手法の例</h3>
     <ul>
       <li>統計学・計量経済学（回帰分析、時系列分析など）</li>
@@ -55,7 +48,6 @@ has_contact: true
     </ul>
   </div>
   <div class="feature">
-    <span class="feature-icon">{% include icon.html name="paper" %}</span>
     <h3>データの例</h3>
     <ul>
       <li>株価・取引データ</li>
@@ -90,21 +82,12 @@ has_contact: true
   </div>
 </div>
 
-<section class="band">
-  <h2>研究環境</h2>
-  <div class="features program-grid-two">
-    <div class="feature">
-      <span class="feature-icon">{% include icon.html name="clock" %}</span>
-      <h3>研究時間</h3>
-      <p>コアタイムはありません。社会人の方はオンラインでのミーティングも活用できます。</p>
-    </div>
-    <div class="feature">
-      <span class="feature-icon">{% include icon.html name="home" %}</span>
-      <h3>研究場所</h3>
-      <p>自宅や大学など、自分に合う場所で研究できます。大学では学生室や図書館を利用できます。</p>
-    </div>
-  </div>
-</section>
+<h2>研究環境</h2>
+
+<dl class="program-facts">
+  <div><dt>研究時間</dt><dd>コアタイムはありません。社会人の方はオンラインでのミーティングも活用できます。</dd></div>
+  <div><dt>研究場所</dt><dd>自宅や大学など、自分に合う場所で研究できます。大学では学生室や図書館を利用できます。</dd></div>
+</dl>
 
 <h2>前提とする知識・スキル</h2>
 

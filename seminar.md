@@ -4,9 +4,8 @@ title: 学部ゼミ
 permalink: /seminar/
 theme: friendly
 hero_style: navy
-eyebrow: Undergraduate Seminar
 hero: '<span>学部ゼミ</span>'
-hero_lead: 横浜国立大学経営学部の学生を対象に、金融データを使って投資理論を学ぶゼミです。
+hero_lead: 経営学部の学生を対象に、金融データを使って投資理論を学びます。
 program_guide: true
 page_links:
   - label: 研究テーマ
@@ -122,7 +121,7 @@ has_contact: true
 - 経営学研究のためのテキストデータ分析
 - 銀行論
 
-<section class="band" id="results">
+<section class="program-section" id="results">
   <h2>ゼミ生の研究発表</h2>
   {% include student-pubs.html %}
 </section>

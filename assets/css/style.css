@@ -265,166 +265,193 @@ main.container { max-width: calc(50rem + 40px); }
 .page-directory a { display: block; font-weight: 700; }
 .page-directory span { display: block; color: var(--muted); font-size: 0.875rem; }
 
+/* ---------- ホーム・進学案内 ---------- */
+.hero:is(.hero-home, :has(+ .program-guide)) {
+  padding-block: clamp(24px, 4vw, 48px);
+  background: var(--bg-soft);
+  color: var(--navy);
+}
+.hero:has(+ .program-guide) { background: var(--bg); }
+.hero:is(.hero-home, :has(+ .program-guide))::after { content: none; }
+.hero:is(.hero-home, :has(+ .program-guide)) .container,
+.hero-home + main.container,
+main.container.program-guide { max-width: 60rem; }
+.hero:is(.hero-home, :has(+ .program-guide)) .hero-title {
+  font-size: clamp(1.9rem, 4vw, 2.7rem);
+}
+.hero:is(.hero-home, :has(+ .program-guide)) .hero-lead {
+  margin-top: 10px;
+  font-size: 1rem;
+  color: var(--text);
+}
+.hero-home + .container .content,
+.hero + .container.program-guide .content { padding-top: 0; }
+.hero-home + .container .contact-box,
+.program-guide .contact-box {
+  margin-top: 40px;
+  padding: 20px 0 0;
+  border: 0;
+  border-top: 1px solid var(--line);
+  border-radius: 0;
+  background: transparent;
+}
+
 /* ---------- 学部ゼミ・大学院 ---------- */
-main.container.program-guide,
-.hero:has(+ .program-guide) .container { max-width: var(--max); }
-.program-guide .page-directory ul,
+.program-guide .page-directory {
+  margin-bottom: clamp(24px, 4vw, 40px);
+  padding: 10px 0;
+  border-block: 1px solid var(--line);
+}
+.program-guide .page-directory ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 20px;
+}
+.program-guide .page-directory li { padding: 0; border: 0; }
+.program-guide .page-directory a {
+  padding-block: 7px;
+  font-size: 0.9375rem;
+  font-weight: 500;
+}
+.program-guide .content > h2 {
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+}
+.program-guide .page-directory + * { margin-top: 0; }
+.program-guide .page-directory + h2 { padding-top: 0; border-top: 0; }
+.program-guide .content > p:not(.table-caption) { max-width: 42em; }
+.program-section { margin-top: 48px; }
 .program-grid-two,
 .program-grid-three {
   display: grid;
-  gap: 12px;
-}
-.program-guide .page-directory ul { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-.program-guide .page-directory li { display: flex; padding: 0; border: 0; }
-.program-guide .page-directory a {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 8px;
-  width: 100%;
-  padding: 12px 14px;
-  border: 1px solid var(--line);
-  border-left: 3px solid var(--blue);
-  border-radius: 8px;
-  background: var(--bg-soft);
-}
-.program-guide .page-directory a::after {
-  content: "";
-  flex: 0 0 7px;
-  height: 7px;
-  border-right: 2px solid currentColor;
-  border-bottom: 2px solid currentColor;
-  transform: translateY(-2px) rotate(45deg);
-}
-.program-guide .page-directory a:lang(en)::after { content: none; }
-.program-guide .page-directory a:is(:hover, :focus-visible) { background: var(--blue-light); }
-.program-guide .content > h2 {
-  padding-top: clamp(18px, 3vw, 28px);
-  border-top: 1px solid var(--line);
-}
-.program-guide .content > p:not(.table-caption) { max-width: 48em; }
-.program-guide .band {
-  margin-inline: 0;
-  padding-inline: 0;
-  border-image: linear-gradient(var(--bg-soft) 0 0) fill 0 / 0 / 0 100vw;
+  gap: clamp(16px, 4vw, 32px);
 }
 .program-guide .program-grid-two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .program-guide .program-grid-three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-.program-guide .course,
-.program-guide .roadmap li { padding: clamp(16px, 3vw, 24px); }
+.program-guide :is(.feature, .course, .roadmap li) {
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+}
+.program-guide .feature .example {
+  margin-top: 6px;
+  padding: 0;
+  background: transparent;
+  color: var(--muted);
+}
+.program-guide .feature .example::before { content: "例　"; }
+.program-guide .roadmap .step {
+  padding: 0;
+  background: transparent;
+  color: var(--muted);
+}
+.program-guide .roadmap h3 { margin-top: 2px !important; }
 .program-guide .course { margin: 0; }
 .program-guide .course p { margin: 12px 0 0; font-size: 0.9375rem; }
 .program-guide .course ul,
 .program-guide .callout ul { margin-block: 10px; }
-.program-guide .contact-box { padding: clamp(16px, 4vw, 32px); }
 .program-facts { margin: 16px 0; }
 .program-facts > div {
   display: grid;
   grid-template-columns: minmax(10rem, 25%) minmax(0, 1fr);
-  gap: 4px 16px;
-  padding: 10px 0;
-  border-bottom: 1px solid var(--line);
+  gap: 0 16px;
+  padding-block: 6px;
 }
-.program-facts > div:first-child { border-top: 1px solid var(--line); }
 .program-facts dt { color: var(--navy); font-weight: 700; }
 .program-facts dd { margin: 0; }
 .program-guide .compare td ul { margin: 6px 0 0; }
+.program-guide .compare thead th { background: var(--bg-soft); color: var(--navy); }
+.program-guide .jump a {
+  padding: 4px 0;
+  border: 0;
+  border-radius: 0;
+  color: var(--accent);
+  text-decoration: underline;
+}
+.program-guide .jump { gap: 12px 24px; }
+.program-guide .callout {
+  padding: 4px 0 4px 16px;
+  border-left-width: 2px;
+  border-radius: 0;
+  background: transparent;
+}
+.program-guide .faq details {
+  margin: 0;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  border-radius: 0;
+}
+.program-guide .faq summary { display: list-item; padding: 12px 0; list-style: revert; color: var(--navy); }
+.program-guide .faq summary::-webkit-details-marker { display: revert; }
+.program-guide .faq summary::before,
+.program-guide .faq summary::after { content: none; }
+.program-guide .faq details > div { padding: 0 0 12px; }
 
 @media (max-width: 780px) {
-  .program-guide .page-directory ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .program-guide .program-grid-three { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 600px) {
+  .program-guide .page-directory ul {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 12px;
+  }
   .program-guide .program-grid-two,
   .program-facts > div { grid-template-columns: minmax(0, 1fr); }
 }
 
-/* ---------- Home ---------- */
-.hero-home { padding-block: clamp(24px, 5vw, 56px); }
-.hero-home .hero-eyebrow { letter-spacing: 0.06em; }
-.hero-home .container,
-.hero-home + main.container { max-width: var(--max); }
-.hero-home + .container .content { padding-top: clamp(20px, 4vw, 40px); }
+/* ---------- ホーム ---------- */
 .content :is(.home-guide-list, .home-links, .home-entries) {
   list-style: none;
   margin: 0;
   padding: 0;
 }
 .content :is(.home-guide-list, .home-links, .home-entries) > li { margin: 0; }
-.home-guide-list,
-.home-updates {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: clamp(12px, 3vw, 32px);
-}
-.home-guide-link {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
-  align-items: center;
-  gap: 4px 12px;
-  height: 100%;
-  padding: clamp(14px, 3vw, 24px);
-  border: 1px solid var(--line);
-  border-left: 3px solid var(--blue);
-  border-radius: var(--radius);
-  background: var(--bg-soft);
-  text-decoration: none;
-}
-.home-guide-link:is(:hover, :focus-visible) { background: var(--blue-light); }
-.home-guide-link strong { color: var(--navy); font-size: clamp(1.125rem, 2.5vw, 1.4rem); }
-.home-guide-link:is(:hover, :focus-visible) strong { text-decoration: underline; }
-.home-guide-link svg { grid-area: 1 / 2 / 3 / 3; font-size: 1.4rem; }
-.home-guide-link span,
-.home-entry-meta,
-.home-profile span { display: block; color: var(--muted); font-size: 0.875rem; }
-.content .home-links {
+.content :is(.home-guide-list, .home-links) {
   display: flex;
   flex-wrap: wrap;
   gap: 0 24px;
-  margin-top: 12px;
 }
-.home-links a,
-.home-section-link { display: inline-block; padding-block: 6px; }
-.home-section {
-  margin-top: clamp(32px, 6vw, 60px);
-  padding-top: clamp(20px, 4vw, 32px);
+.content .home-guide-list {
+  padding-block: 9px;
+  border-bottom: 1px solid var(--line);
+}
+.home-guide-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding-block: 8px;
+  font-weight: 700;
+}
+.home-guide-link svg { flex: 0 0 auto; }
+.home-links a { display: inline-block; padding-block: 6px; }
+.home-section { margin-top: clamp(32px, 5vw, 52px); }
+.home-section + .home-section {
   border-top: 1px solid var(--line);
+  padding-top: 18px;
 }
 .content .home-section h2 { margin-top: 0; }
-.home-research {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 8px clamp(16px, 3vw, 32px);
-  margin: 0;
-}
+.home-research { margin: 0 0 12px; }
 .home-research > div {
-  padding: 12px 0;
-  border-top: 2px solid var(--blue-light);
+  display: grid;
+  grid-template-columns: minmax(14em, 28%) minmax(0, 1fr);
+  gap: 0 16px;
+  padding-block: 8px;
 }
-.home-research dt { display: flex; align-items: center; gap: 8px; color: var(--navy); font-weight: 700; }
-.home-research dt svg { flex: 0 0 auto; color: var(--blue); font-size: 1.25rem; }
-.home-research dd { margin: 6px 0 0; font-size: 0.9375rem; }
-.home-updates { grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); }
+.home-research dt { color: var(--navy); font-weight: 700; }
+.home-research dd { margin: 0; }
 .home-entries > li {
   display: grid;
-  gap: 4px;
-  padding-block: 12px;
-  border-bottom: 1px solid var(--line);
-  font-size: 0.9375rem;
+  grid-template-columns: 4.5rem minmax(0, 1fr);
+  align-items: baseline;
+  gap: 8px 12px;
+  padding-block: 8px;
 }
-.home-entries > li:first-child { border-top: 1px solid var(--line); }
-.home-entry-meta { font-variant-numeric: tabular-nums; }
-.home-section-link { margin-top: 6px; }
-.home-profile { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 24px; }
-.content .home-profile h2,
-.home-profile p { margin: 0; }
-.home-profile a { font-weight: 700; }
-.hero-home + .container .contact-box { margin-top: 32px; padding: clamp(16px, 4vw, 32px); }
+.home-entry-meta { color: var(--muted); font-size: 0.875rem; font-variant-numeric: tabular-nums; }
 
-@media (max-width: 660px) {
-  .home-guide-list,
-  .home-research { grid-template-columns: 1fr; }
-  .home-updates { row-gap: 32px; }
+@media (max-width: 620px) {
+  .home-research > div { grid-template-columns: minmax(0, 1fr); }
 }
 
 /* 全幅の帯 */
