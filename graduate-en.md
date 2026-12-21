@@ -25,7 +25,7 @@ has_contact: true
 
 <h2>To Prospective Students</h2>
 
-The Goshima Lab welcomes students who are eager to conduct research in **finance**. We accept students regardless of their university, their background in humanities or sciences, or whether they are working professionals. No prior permission from the lab is required to apply. If you would like a meeting to discuss the direction of your research topic or to ask about the program, please feel free to contact us (online meetings are available).
+The Goshima Lab welcomes students who are eager to conduct research in **finance**, with a focus on **investments** (asset pricing and portfolio choice). We accept students regardless of their university, their background in humanities or sciences, or whether they are working professionals. No prior permission from the lab is required to apply. If you would like a meeting to discuss the direction of your research topic or to ask about the program, please feel free to contact us (online meetings are available).
 
 <div class="callout">
   <p class="callout-title">Japanese language requirement</p>
@@ -39,28 +39,28 @@ The Goshima Lab welcomes students who are eager to conduct research in **finance
 
 <h2 id="themes">Examples of Research Topics and Methods</h2>
 
-Research topics are set according to each student's interests. Examples of topics, methods, and data are as follows.
+Research topics are set according to each student's interests, and methods are chosen to fit the question. Examples of topics, methods, and data are as follows.
 
 <div class="features">
   <div class="feature">
     <span class="feature-icon">{% include icon.html name="chart" %}</span>
     <h3>Topics</h3>
     <ul>
-      <li>Quantitative analysis of investment risk</li>
-      <li>Asset price prediction models</li>
-      <li>Anomalies in financial markets</li>
-      <li>Macroeconomy and financial markets</li>
-      <li>News, corporate disclosures, and financial markets</li>
-      <li>Climate change risk and financial markets</li>
+      <li>Asset pricing models and risk premia (which risks are rewarded with higher returns)</li>
+      <li>Portfolio choice, diversification, and downside risk</li>
+      <li>Market efficiency and anomalies</li>
+      <li>The business cycle, monetary policy, and stock, bond, and currency markets</li>
+      <li>Information (earnings announcements, news, etc.) and investor decisions</li>
     </ul>
+    <p>Students can also explore these questions in the context of climate change or crypto-assets.</p>
   </div>
   <div class="feature">
     <span class="feature-icon">{% include icon.html name="ai" %}</span>
     <h3>Methods</h3>
     <ul>
       <li>Statistics and econometrics (regression, time series analysis, etc.)</li>
-      <li>Machine learning and deep learning</li>
-      <li>Natural language processing (text data analysis)</li>
+      <li>Machine learning</li>
+      <li>Text data analysis</li>
       <li>Data collection and analysis with Python, etc.</li>
     </ul>
   </div>

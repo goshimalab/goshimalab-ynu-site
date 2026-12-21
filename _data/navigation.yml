@@ -12,11 +12,11 @@
   children:
     - title: 大学院の案内
       url: /graduate/
-    - title: 社会人の方へ
+    - title: 働きながら博士を目指す方へ
       url: /professional/
+- title: 共同研究・講演
+  url: /industry/
 - title: 教員紹介
   url: /teacher/
-- title: 企業の方へ
-  url: /industry/
 - title: English
   url: /en/graduate/

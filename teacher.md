@@ -25,6 +25,11 @@ has_contact: true
   <p>日本銀行金融研究所、早稲田大学、三菱UFJ銀行等を経て、2023年より現職。</p>
 </div>
 
+<ul class="home-links">
+  <li><a href="https://researchmap.jp/keiichi-goshima">研究業績（researchmap）{% include icon.html name="arrow" %}</a></li>
+  <li><a href="{{ '/industry/' | relative_url }}">共同研究・講演・取材のご相談{% include icon.html name="arrow" %}</a></li>
+</ul>
+
 <h2 id="awards">受賞歴</h2>
 
 <ul class="award-list">

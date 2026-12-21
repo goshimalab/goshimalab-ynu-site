@@ -8,12 +8,12 @@ hero: '<span>学部ゼミ</span>'
 hero_lead: 経営学部の学生を対象に、金融データを使って投資理論を学びます。
 program_guide: true
 page_links:
+  - label: 応募と選考
+    url: /seminar/#selection
   - label: 研究テーマ
     url: /seminar/#finance
   - label: 3年間の活動
     url: /seminar/#activities
-  - label: 選考について
-    url: /seminar/#selection
   - label: よくある質問
     url: /seminar/#faq
 description: 横浜国立大学経営学部・五島ゼミ（ファイナンス・投資理論）の案内です。
@@ -26,31 +26,48 @@ has_contact: true
 
 <dl class="program-facts">
   <div><dt>発表の機会</dt><dd>学会やデータ分析コンペへの参加を目指します。</dd></div>
-  <div><dt>進路</dt><dd>投資銀行、資産運用会社、政府系金融機関などで活かせる分析力を身につけます。</dd></div>
+  <div><dt>身につく力と活かせる仕事</dt><dd>投資理論とデータ分析の力を身につけます。投資銀行、資産運用会社、政府系金融機関などで活かせます。</dd></div>
   <div><dt>2026年の在籍人数</dt><dd>4年生7名・3年生3名</dd></div>
 </dl>
 
-<h2 id="finance">ゼミで学ぶファイナンス</h2>
+<h2 id="selection">応募と選考</h2>
+
+<dl class="program-facts">
+  <div><dt>対象</dt><dd>経営学部の学生</dd></div>
+  <div><dt>選考方法</dt><dd>面接で、ゼミの方針と応募者の希望が合うかを確認します。</dd></div>
+  <div><dt>経験・履修歴</dt><dd>プログラミング経験や、統計学・データ分析の履修歴は選考に影響しません。</dd></div>
+  <div><dt>日程</dt><dd>学務からお知らせします。</dd></div>
+  <div><dt>質問</dt><dd>ゼミ説明会のQ&amp;Aで受け付けます。</dd></div>
+</dl>
+
+<h2 id="finance">ゼミで学ぶ投資理論</h2>
+
+<p>ファイナンスの中でも、お金を運用する投資家の立場から市場を考える<strong>投資理論</strong>を中心に学びます。卒業論文のテーマは、次のような問いを出発点に、各自の関心に合わせて決めます。</p>
 
 <div class="features program-grid-three">
   <div class="feature">
-    <h3>投資のリスクを測る</h3>
-    <p>値動きや損失の可能性を数値で測ります。</p>
-    <p class="example">複数の資産を組み合わせると、リスクはどのくらい下がるか？</p>
+    <h3>リスクとリターン</h3>
+    <p>リスクの高い資産ほど、平均的に高いリターンが得られるのかを、実際の株価データで確かめます。</p>
+    <p class="example">値動きの大きい株式は、本当に高いリターンをもたらしているか？</p>
   </div>
   <div class="feature">
-    <h3>資産価格を予測する</h3>
-    <p>株価やリターンの予測モデルを作り、精度を検証します。理論で説明しにくい値動き（アノマリー）も扱います。</p>
-    <p class="example">どの情報が株式リターンの予測に役立つか？</p>
+    <h3>分散投資</h3>
+    <p>複数の資産を組み合わせると、リスクがどのくらい下がるかを測ります。</p>
+    <p class="example">株式と債券を組み合わせると、リスクはどのくらい下がるか？</p>
   </div>
   <div class="feature">
-    <h3>気候変動と金融市場</h3>
-    <p>気候リスクや企業の環境対策が市場でどう評価されるかを分析します。</p>
-    <p class="example">企業のCO2排出量によって、株式の評価は変わるか？</p>
+    <h3>景気・金利と市場</h3>
+    <p>景気や金融政策の変化が、株価・金利・為替にどう伝わるかを調べます。</p>
+    <p class="example">金利が上がると、どのような企業の株価が下がりやすいか？</p>
+  </div>
+  <div class="feature">
+    <h3>情報と投資家の判断</h3>
+    <p>決算発表やニュースが、株価にどう織り込まれるかを調べます。理論で説明しにくい値動き（アノマリー）も扱います。</p>
+    <p class="example">決算発表のあと、株価はどのくらいの速さで反応するか？</p>
   </div>
 </div>
 
-<p><a href="{{ '/finance/' | relative_url }}">ファイナンスとは</a></p>
+<p><a href="{{ '/finance/' | relative_url }}">投資理論とは（ファイナンスの紹介）</a></p>
 
 <h2 id="activities">3年間の活動</h2>
 
@@ -72,14 +89,6 @@ has_contact: true
   </li>
 </ol>
 
-<h2 id="selection">選考について</h2>
-
-<dl class="program-facts">
-  <div><dt>選考方法</dt><dd>面接で、ゼミの方針と応募者の希望が合うかを確認します。</dd></div>
-  <div><dt>経験・履修歴</dt><dd>プログラミング経験や、統計学・データ分析の履修歴は選考に影響しません。</dd></div>
-  <div><dt>日程・質問</dt><dd>日程は学務からお知らせします。質問はゼミ説明会のQ&amp;Aで受け付けます。</dd></div>
-</dl>
-
 <h2 id="data">扱うデータ</h2>
 
 <div class="table-wrap">
@@ -93,7 +102,7 @@ has_contact: true
     </tr>
     <tr role="row">
       <th scope="row" role="rowheader">企業・経済のデータ</th>
-      <td role="cell"><span class="compare-label" aria-hidden="true">内容</span>企業の財務情報やCO2排出量、景気・物価・金利などの経済指標</td>
+      <td role="cell"><span class="compare-label" aria-hidden="true">内容</span>企業の財務情報、景気・物価・金利などの経済指標</td>
       <td role="cell"><span class="compare-label" aria-hidden="true">分析の例</span>企業の特徴や経済の動きと株式リターンの関係</td>
     </tr>
     <tr role="row">

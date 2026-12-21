@@ -31,9 +31,9 @@ assets/img/             ロゴ・favicon
 | ファイナンスとは | `finance.md` | `/finance/` | （メニューなし・本文リンクから） |
 | 学部ゼミ | `seminar.md` | `/seminar/` | 学部ゼミ |
 | 大学院 | `graduate.md` | `/graduate/` | 大学院 |
-| 社会人の方へ | `professional.md` | `/professional/` | 大学院 ＞ 社会人の方へ |
+| 働きながら博士を目指す方へ | `professional.md` | `/professional/` | 大学院 ＞ 働きながら博士を目指す方へ |
 | 教員紹介 | `teacher.md` | `/teacher/` | 教員紹介 |
-| 企業の方へ | `industry.md` | `/industry/` | 企業の方へ |
+| 企業・金融機関・メディアの方へ | `industry.md` | `/industry/` | 共同研究・講演 |
 | Graduate School（英語） | `graduate-en.md` | `/en/graduate/` | English |
 
 英語版ページは front matter に `lang: en` を書きます。これだけで、メニュー・フッター・定型文が英語に切り替わります。
@@ -109,7 +109,7 @@ assets/img/             ロゴ・favicon
   children:
     - title: 大学院の案内
       url: /graduate/
-    - title: 社会人の方へ
+    - title: 働きながら博士を目指す方へ
       url: /professional/
 ```
 

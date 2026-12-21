@@ -1,49 +1,81 @@
 ---
 layout: default
-title: 企業の方へ
+title: 企業・金融機関・メディアの方へ
 permalink: /industry/
 hero_style: navy
-eyebrow: For Companies
-hero: '<span>企業の方へ</span>'
-hero_lead: 共同研究・受託研究、学術指導、顧問・社外委員、講演・社内研修などのご相談を承っています。ファイナンスの知見を、実務の課題解決にお役立てください。
+eyebrow: Collaboration
+hero: '<span>企業・金融機関・</span><span>メディアの方へ</span>'
+hero_lead: 投資理論とデータ分析の知見を、運用・リスク管理・調査の実務に役立てます。共同研究・受託研究、学術指導、講演・研修、取材などのご相談を承っています。
 page_links:
+  - label: ご相談の例
+    url: /industry/#cases
+  - label: お役に立てる分野
+    url: /industry/#expertise
   - label: 連携メニュー
     url: /industry/#menu
   - label: 費用の目安
     url: /industry/#cost
   - label: 進め方
     url: /industry/#flow
-description: 横浜国立大学・五島研究室への共同研究・受託研究、学術指導、兼業（顧問・社外委員・講演）、寄附金、取材などのご相談について案内します。
+description: 横浜国立大学・五島研究室（投資理論）への共同研究・受託研究、学術指導、兼業（顧問・社外委員・講演）、寄附金、取材などのご相談について案内します。
 has_contact: true
 ---
 
-<h2>企業・団体の皆さまへ</h2>
+<h2>企業・金融機関・メディアの皆さまへ</h2>
 
-五島研究室は、ファイナンス（金融・投資）の実証研究に取り組んでいます。統計学・計量経済学に加えて、機械学習や自然言語処理などの手法を用いて、金融市場や企業・経済に関するデータを分析しています。
+五島研究室は、ファイナンスの中でも<strong>投資理論</strong>を中心に研究しています。資産の価格とリターン、分散投資とリスク、景気・金利と市場のつながり、情報と投資家の判断といった問いを、統計学・計量経済学・機械学習などを使って、実際の金融データで検証します。
 
-これまで、日本銀行金融研究所や民間金融機関での実務経験を経て大学に移っており、学術研究と実務の両方の視点から課題に向き合うことを重視しています。企業・金融機関・官公庁の皆さまからの、共同研究や受託研究、学術指導、顧問・社外委員、講演・社内研修などのご相談をお引き受けしています。
+教員は日本銀行金融研究所や民間金融機関での実務経験を経て大学に移っており、学術研究と実務の両方の視点から課題に向き合うことを重視しています。内容が固まっていない段階でも、まずはメールでご相談ください。
+
+<p><a href="#contact">メールで相談する</a></p>
+
+<h2 id="cases">ご相談の例</h2>
+
+次のようなご相談に対応しています。あてはまるものがなくても、お気軽にお問い合わせください。
+
+<ul class="home-entries home-consult">
+  <li><span class="home-entry-meta">一緒に研究したい</span><span>運用やリスク管理の課題を、中長期的なテーマとして共同で検証したい（<a href="#menu">共同研究</a>）</span></li>
+  <li><span class="home-entry-meta">調査・分析を依頼したい</span><span>対象と期間を決めて、市場や投資戦略の分析を任せたい（<a href="#menu">受託研究</a>）</span></li>
+  <li><span class="home-entry-meta">専門家の意見がほしい</span><span>社内で行った分析の設計や結果の解釈について、学術的な助言がほしい（<a href="#menu">学術指導・技術相談</a>）</span></li>
+  <li><span class="home-entry-meta">社員に学んでほしい</span><span>投資理論、リスクとリターン、データ分析の考え方を研修で学びたい（<a href="#menu">講演・社内研修</a>）</span></li>
+  <li><span class="home-entry-meta">取材・寄稿をお願いしたい</span><span>金融市場の動きや投資の考え方について、専門家のコメントや記事がほしい（<a href="#menu">取材・原稿執筆</a>）</span></li>
+  <li><span class="home-entry-meta">継続的に助言してほしい</span><span>アドバイザーや委員会の委員として、定期的に意見がほしい（<a href="#menu">顧問・社外委員</a>）</span></li>
+</ul>
 
 <h2 id="expertise">お役に立てる分野</h2>
 
 <div class="features">
   <div class="feature">
     <span class="feature-icon">{% include icon.html name="chart" %}</span>
-    <h3>金融市場のデータ分析</h3>
-    <p>株式・債券・為替・暗号資産などの価格データを対象に、リスクの計測、価格形成の分析、市場間の連動性、金融政策の影響などを定量的に分析します。</p>
+    <h3>資産の価格とリターン</h3>
+    <p>株式や債券の価格とリターンに関わる要因を、データで調べます。どのようなリスクがリターンに結びつくかを検証します。</p>
+    <p class="example"><strong>相談の例</strong>　自社で使っている銘柄選択の指標が、本当にリターンの説明に役立っているかを確かめたい。</p>
   </div>
   <div class="feature">
-    <span class="feature-icon">{% include icon.html name="text" %}</span>
-    <h3>テキストデータ分析</h3>
-    <p>ニュース記事や企業の開示資料、SNS などのテキストを自然言語処理・機械学習で分析し、センチメントや景況感の指数化、市場・業績との関係の検証を行います。</p>
+    <span class="feature-icon">{% include icon.html name="yen" %}</span>
+    <h3>分散投資とリスク管理</h3>
+    <p>資産の組み合わせ方や、値動き・大きな損失の可能性の測り方を、データにもとづいて分析します。</p>
+    <p class="example"><strong>相談の例</strong>　金利が大きく動く局面で、資産配分のリスクがどう変わるかを評価したい。</p>
   </div>
   <div class="feature">
-    <span class="feature-icon">{% include icon.html name="leaf" %}</span>
-    <h3>ESG・気候変動と金融</h3>
-    <p>ESG への取り組みや気候変動リスクが企業価値・業績や金融市場にどう影響するかを分析します。サステナブルファイナンスやリスク計測が対象です。</p>
+    <span class="feature-icon">{% include icon.html name="briefcase" %}</span>
+    <h3>景気・金利と市場のつながり</h3>
+    <p>景気や金融政策の変化が、株式・債券・為替の各市場にどう伝わるかを定量的に分析します。</p>
+    <p class="example"><strong>相談の例</strong>　金融政策の変更が、保有資産の価格にどのような経路で影響するかを整理したい。</p>
+  </div>
+  <div class="feature">
+    <span class="feature-icon">{% include icon.html name="team" %}</span>
+    <h3>情報と投資家の判断</h3>
+    <p>企業の発表やニュースなどの情報が、投資家の判断を通じて価格にどう反映されるかを分析します。ニュース記事や開示資料などのテキストデータも扱えます。</p>
+    <p class="example"><strong>相談の例</strong>　ニュースや開示資料の内容を、市場の分析に使える指標にできるか検討したい。</p>
   </div>
 </div>
 
-<p>研究テーマや業績の詳細は、<a href="{{ '/' | relative_url }}#research">研究内容</a>・<a href="{{ '/teacher/' | relative_url }}">教員紹介</a>、および <a href="https://researchmap.jp/keiichi-goshima">researchmap</a> をご覧ください。</p>
+<ul class="notes">
+  <li>上の「相談の例」は、ご相談いただける内容を説明するための例です。運用成績を約束するものではなく、個別銘柄の推奨も行いません。</li>
+</ul>
+
+<p>研究テーマや業績の詳細は、<a href="{{ '/' | relative_url }}#research">研究テーマ</a>・<a href="{{ '/teacher/' | relative_url }}">教員紹介</a>、および <a href="https://researchmap.jp/keiichi-goshima">researchmap</a> をご覧ください。</p>
 
 <h2 id="menu">連携メニュー</h2>
 

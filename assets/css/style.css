@@ -328,7 +328,6 @@ main.container.program-guide { max-width: 60rem; }
 .program-facts dt { color: var(--navy); font-weight: 700; }
 .program-facts dd { margin: 0; }
 .compare td ul { margin: 6px 0 0; }
-.program-guide .feature .example::before { content: "問いの例　"; color: var(--accent); font-weight: 700; }
 
 @media (max-width: 600px) {
   .program-facts > div { grid-template-columns: minmax(0, 1fr); padding-inline: 0; }
@@ -558,10 +557,18 @@ main.container.program-guide { max-width: 60rem; }
 .home-profile-facts dt { color: var(--navy); font-size: 0.875rem; font-weight: 700; }
 .home-profile-facts dd { margin: 2px 0 0; font-size: 0.875rem; line-height: 1.7; }
 
-/* 企業の方へ・連絡先 */
-.home-industry { background: var(--bg-soft); border: 1px solid var(--line); }
-.home-industry p { margin: 0 0 8px; font-size: 1rem; }
-.home-industry p:last-child { margin: 0; font-weight: 700; }
+/* セクションの導入文・補足 */
+.content .home-section > h2 + p { max-width: 44em; margin: -8px 0 24px; }
+.content .home-note { margin: 16px 0 0; color: var(--muted); font-size: 0.875rem; }
+
+/* 企業・金融機関・メディアの方へ：相談例 */
+.home-consult > li { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+.home-consult .home-entry-meta { color: var(--navy); letter-spacing: 0; }
+.content .home-consult a { color: var(--accent); text-decoration: underline; }
+.content .home-consult + .home-links { margin-top: 20px; }
+
+/* 連絡先 */
+.home-contact { margin-top: clamp(56px, 8vw, 88px); }
 
 @media (max-width: 780px) {
   .home-program { padding: 22px 20px; }
@@ -673,6 +680,7 @@ main.container.program-guide { max-width: 60rem; }
   font-size: 0.875rem;
   color: var(--text);
 }
+.feature .example strong { color: var(--accent); }
 
 /* ---------- Roadmap（学部） ---------- */
 .roadmap { list-style: none; padding: 0 !important; margin: 32px 0; display: grid; gap: 20px; grid-template-columns: minmax(0, 1fr); }
