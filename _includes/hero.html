@@ -3,5 +3,12 @@
     {% if page.eyebrow %}<p class="hero-eyebrow">{{ page.eyebrow }}</p>{% endif %}
     <h1 class="hero-title">{{ page.hero }}</h1>
     {% if page.hero_lead %}<p class="hero-lead">{{ page.hero_lead }}</p>{% endif %}
+    {% if page.hero_links %}
+    <ul class="hero-links">
+      {% for link in page.hero_links %}
+      <li><a class="btn {% if forloop.first %}btn-white{% else %}btn-ghost{% endif %}" href="{{ link.url | relative_url }}">{{ link.label }}{% include icon.html name="arrow" %}</a></li>
+      {% endfor %}
+    </ul>
+    {% endif %}
   </div>
 </section>
