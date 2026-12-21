@@ -320,8 +320,8 @@ main.container.program-guide { max-width: 60rem; }
   display: grid;
   gap: clamp(16px, 4vw, 32px);
 }
-.program-guide .program-grid-two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-.program-guide .program-grid-three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+/* テキストのまとまりは横に並べず、縦1列に積む */
+.program-guide :is(.program-grid-two, .program-grid-three) { grid-template-columns: minmax(0, 1fr); }
 .program-guide :is(.feature, .course, .roadmap li) {
   padding: 0;
   border: 0;
@@ -382,16 +382,12 @@ main.container.program-guide { max-width: 60rem; }
 .program-guide .faq summary::after { content: none; }
 .program-guide .faq details > div { padding: 0 0 12px; }
 
-@media (max-width: 780px) {
-  .program-guide .program-grid-three { grid-template-columns: minmax(0, 1fr); }
-}
 @media (max-width: 600px) {
   .program-guide .page-directory ul {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 0 12px;
   }
-  .program-guide .program-grid-two,
   .program-facts > div { grid-template-columns: minmax(0, 1fr); }
 }
 
@@ -437,15 +433,19 @@ main.container.program-guide { max-width: 60rem; }
 
 .home-research {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 16px;
+  gap: 12px;
 }
 .home-research > li {
-  padding: 24px 22px;
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr);
+  gap: 0 18px;
+  padding: 22px 24px;
   border: 1px solid var(--line);
   border-radius: var(--radius);
   background: #fff;
 }
+.home-research-icon { grid-row: span 2; }
+.home-research > li > :not(.home-research-icon) { grid-column: 2; }
 .home-research-icon {
   display: inline-flex;
   align-items: center;
@@ -457,7 +457,7 @@ main.container.program-guide { max-width: 60rem; }
   color: var(--accent);
   font-size: 22px;
 }
-.content .home-research h3 { margin: 16px 0 6px; font-size: 1.05rem; line-height: 1.5; }
+.content .home-research h3 { margin: 0 0 4px; font-size: 1.05rem; line-height: 1.5; }
 .home-research p { margin: 0; color: var(--muted); font-size: 0.9375rem; line-height: 1.75; }
 
 .content .home-links {
@@ -499,7 +499,6 @@ main.container.program-guide { max-width: 60rem; }
 
 .home-bottom {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   gap: 16px;
   margin-top: clamp(56px, 8vw, 88px);
 }
@@ -513,16 +512,21 @@ main.container.program-guide { max-width: 60rem; }
 /* 研究室について */
 .home-about-lead { max-width: 44em; margin: 0 0 28px; font-size: 1.05rem; }
 .home-facts {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
   margin: 0;
   border-block: 1px solid var(--line);
 }
-.home-facts > div { padding: 20px 24px; }
-.home-facts > div + div { border-left: 1px solid var(--line); }
+.home-facts > div {
+  display: grid;
+  grid-template-columns: 7em minmax(0, 1fr);
+  align-items: baseline;
+  gap: 0 16px;
+  padding: 12px 4px;
+}
+.home-facts > div + div { border-top: 1px solid var(--line); }
+.home-facts dd.home-facts-note { grid-column: 2; }
 .home-facts dt { color: var(--muted); font-size: 0.875rem; font-weight: 700; }
 .home-facts dd { margin: 0; color: var(--navy); font-size: 1.05rem; font-weight: 700; }
-.home-facts strong { font-size: 2rem; line-height: 1.3; margin-right: 2px; font-variant-numeric: tabular-nums; }
+.home-facts strong { font-size: 1.6rem; line-height: 1.3; margin-right: 2px; font-variant-numeric: tabular-nums; }
 .home-facts dd.home-facts-note { color: var(--muted); font-size: 0.8125rem; font-weight: 400; }
 
 /* 研究テーマ：問いの例と手法 */
@@ -556,7 +560,6 @@ main.container.program-guide { max-width: 60rem; }
 /* 研究室で学ぶ */
 .home-programs {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 16px;
 }
 .home-program {
@@ -601,8 +604,7 @@ main.container.program-guide { max-width: 60rem; }
 /* 教員紹介 */
 .home-profile-body {
   display: grid;
-  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
-  gap: 24px 40px;
+  gap: 16px;
 }
 .home-profile-body p { margin: 0 0 10px; }
 .content .home-profile .home-profile-name { margin-bottom: 6px; font-size: 1.4rem; font-weight: 700; }
@@ -620,28 +622,12 @@ main.container.program-guide { max-width: 60rem; }
 .home-industry p:last-child { margin: 0; font-weight: 700; }
 
 @media (max-width: 780px) {
-  .home-research,
-  .home-programs,
-  .home-profile-body,
-  .home-bottom { grid-template-columns: minmax(0, 1fr); }
   .home-program { padding: 22px 20px; }
-  .home-research > li {
-    display: grid;
-    grid-template-columns: 44px minmax(0, 1fr);
-    gap: 0 16px;
-    padding: 20px 18px;
-  }
-  .home-research-icon { grid-row: span 2; }
-  .home-research-q { grid-column: 2; }
-  .content .home-research h3 { margin-top: 0; }
+  .home-research > li { gap: 0 16px; padding: 20px 18px; }
   .content .home-bottom > * { padding: 22px 20px; }
 }
 @media (max-width: 600px) {
-  .home-facts { grid-template-columns: minmax(0, 1fr); }
-  .home-facts > div { display: grid; grid-template-columns: 6.5em minmax(0, 1fr); align-items: baseline; gap: 0 12px; padding: 12px 0; }
-  .home-facts > div + div { border-left: 0; border-top: 1px solid var(--line); }
-  .home-facts strong { font-size: 1.5rem; }
-  .home-facts dd.home-facts-note { grid-column: 2; }
+  .home-facts > div { grid-template-columns: 6em minmax(0, 1fr); gap: 0 12px; padding-inline: 0; }
 }
 @media (max-width: 480px) {
   .home-entries > li { grid-template-columns: minmax(0, 1fr); padding-inline: 0; }
