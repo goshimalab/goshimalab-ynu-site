@@ -28,11 +28,6 @@ has_contact: true
       <dd><strong>修士・博士</strong></dd>
       <dd class="home-facts-note">社会人・他大学からの進学も歓迎</dd>
     </div>
-    <div>
-      <dt>教員の受賞</dt>
-      <dd><strong>5</strong>件</dd>
-      <dd class="home-facts-note">証券アナリストジャーナル賞ほか</dd>
-    </div>
   </dl>
 </section>
 
@@ -137,18 +132,13 @@ has_contact: true
     </div>
     <dl class="home-profile-facts">
       <div>
-        <dt>主な受賞</dt>
-        <dd>2024年度企業金融研究奨励賞・優秀賞</dd>
-        <dd>証券アナリストジャーナル賞（2015年度・2022年度）</dd>
-      </div>
-      <div>
         <dt>研究助成</dt>
         <dd>金融市場における気候変動リスク計測に関する研究（科研費 若手研究・2024–2026年）</dd>
       </div>
     </dl>
   </div>
   <ul class="home-links">
-    <li><a href="{{ '/teacher/' | relative_url }}">略歴・受賞歴・担当授業{% include icon.html name="arrow" %}</a></li>
+    <li><a href="{{ '/teacher/' | relative_url }}">略歴・研究助成・担当授業{% include icon.html name="arrow" %}</a></li>
   </ul>
 </section>
 
